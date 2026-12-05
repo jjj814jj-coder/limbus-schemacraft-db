@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Limbus Company — スキーマ構築 (自走棋) データベース</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Search & Controls -->
+    <header class="topbar">
+      <div class="brand-row">
+        <div class="brand">
+          <span class="brand-badge">SCHEMA CRAFT</span>
+          <h1>Limbus Company 人格データベース</h1>
+        </div>
+        <div class="topbar-actions">
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="7" />
+              <line x1="20" y1="20" x2="16.5" y2="16.5" />
+            </svg>
+            <input
+              id="searchInput"
+              type="text"
+              placeholder="人格名・囚人名・所属・シナジーで検索（例：中指、蜘蛛の巣、黒獣）"
+              autocomplete="off"
+            />
+            <button id="clearSearchBtn" class="clear-search hidden" type="button" title="検索をクリア">×</button>
+          </div>
+          <select id="sortSelect" class="ctrl-select" title="並び替え">
+            <option value="date_desc">登場日 ↓</option>
+            <option value="cost_desc">コスト ↓</option>
+            <option value="cost_asc">コスト ↑</option>
+            <option value="sinner_asc">囚人順</option>
+          </select>
+          <button id="groupToggleBtn" class="ctrl-btn" type="button" title="選択した囚人ごとにグループ表示">
+            キャラ別表示
+          </button>
+          <button id="resetBtn" class="ctrl-btn ctrl-btn-reset" type="button">
+            リセット
+          </button>
+        </div>
+      </div>
+
+      <!-- Filter Panel: ONLY 屬性(體系) / 斬擊・貫通・打擊 / 人物(日文名) -->
+      <section class="filter-panel" aria-label="フィルター">
+        <!-- Row 1: 屬性 (體系/狀態) + 斬擊/貫通/打擊 -->
+        <div class="filter-row filter-row-top">
+          <div class="filter-group">
+            <div class="filter-group-head">
+              <span class="filter-label">属性・体系</span>
+              <div class="mode-switch" id="kwModeSwitch" role="group" aria-label="属性一致モード">
+                <button type="button" data-mode="OR" class="active" title="選択した属性のいずれかを含む">OR</button>
+                <button type="button" data-mode="AND" title="選択した属性をすべて含む">AND</button>
+              </div>
+            </div>
+            <div class="chip-list" id="keywordFilters"></div>
+          </div>
+
+          <div class="filter-divider"></div>
+
+          <div class="filter-group">
+            <div class="filter-group-head">
+              <span class="filter-label">攻撃タイプ</span>
+              <div class="mode-switch" id="atkModeSwitch" role="group" aria-label="攻撃タイプ一致モード">
+                <button type="button" data-mode="OR" class="active" title="選択した攻撃タイプのいずれかを持つ">OR</button>
+                <button type="button" data-mode="AND" title="選択した攻撃タイプをすべて持つ">AND</button>
+                <button type="button" data-mode="ONLY" title="選択した攻撃タイプのみで構成（純色）">純</button>
+              </div>
+            </div>
+            <div class="chip-list" id="atkFilters"></div>
+          </div>
+
+          <div class="filter-divider"></div>
+
+          <div class="filter-group">
+            <div class="filter-group-head">
+              <span class="filter-label">コスト</span>
+              <button type="button" id="clearCostsBtn" class="mini-clear hidden">クリア</button>
+            </div>
+            <div class="chip-list" id="costFilters"></div>
+          </div>
+        </div>
+
+        <!-- Row 2: 人物 (12 Sinners in Japanese) -->
+        <div class="filter-row">
+          <div class="filter-group filter-group-full">
+            <div class="filter-group-head">
+              <span class="filter-label">人物（複数選択可）</span>
+              <button type="button" id="clearSinnersBtn" class="mini-clear hidden">人物クリア</button>
+            </div>
+            <div class="chip-list sinner-chips" id="sinnerFilters"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Active Summary Bar -->
+      <div class="status-bar">
+        <div class="status-left">
+          <span id="resultCount" class="result-count">0 件発見</span>
+          <div id="activeSummary" class="active-summary"></div>
+        </div>
+        <div class="status-right">
+          <span class="hint-text">カードをクリックでスキル・シナジー詳細を表示</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Cards Container -->
+    <main id="cardsContainer" class="cards-container"></main>
+  </div>
+
+  <!-- Detail Modal -->
+  <div id="detailModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-panel">
+      <button id="modalCloseBtn" class="modal-close" type="button" aria-label="閉じる">×</button>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="data/database.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
