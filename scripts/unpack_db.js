@@ -248,6 +248,21 @@ function main() {
     jpLimtoUI.set(item.id, item.content);
   }
 
+  const jpEgoMap = new Map();
+  for (const f of fs.readdirSync(LOC_JP_DIR)) {
+    if (/^JP_Egos.*\.json$/.test(f)) {
+      for (const item of readJson(path.join(LOC_JP_DIR, f)).dataList || []) {
+        const sid = Math.floor((item.id - 20000) / 100);
+        jpEgoMap.set(item.id, {
+          id: item.id,
+          name: item.name,
+          sinnerId: sid,
+          sinnerName: sinnerNameMap.get(sid) || '',
+        });
+      }
+    }
+  }
+
   const assocNameMap = new Map();
   const assocFilter = readJson(path.join(LOC_JP_DIR, 'JP_FormationNameEtcFilter.json')).dataList;
   for (const item of assocFilter) {
@@ -302,6 +317,7 @@ function main() {
     N_CORP_FNATIC: 'N社の狂信者',
     FAMILY_GA: '賈家',
     FAMILY_GA_CANCELED: '鴻園の君主',
+    BLACK_BEAST: '黒獣',
     BLACK_BEAST_HORSE: '黒獣 - 午',
     BLACK_BEAST_RABBIT: '黒獣 - 卯',
     BLACK_BEAST_SHEEP: '黒獣 - 未',
@@ -309,14 +325,25 @@ function main() {
     BLACK_BEAST_SNAKE: '黒獣 - 巳',
     BLACK_BEAST_OX: '黒獣 - 丑',
     BLACK_BEAST_MONKEY: '黒獣 - 申',
+    RING_FINGER_STUDENT: '薬指 スチューデント',
+    'WUTHERING_HEIGHTS,LINTON': 'ワザリング・ハイツ / エドガー家',
+    EGO_EQUIPMENT: 'E.G.O装備',
+    FIXER: 'フィクサー',
   };
   for (const [k, v] of Object.entries(assocFallback)) {
     if (!assocNameMap.has(k)) assocNameMap.set(k, v);
   }
 
-  // 5. Build Synergy index
+  // 5. Build Synergy index & per-identity official recommended combos
   const synergies = [];
-  const persSynergyMap = new Map(); // personalityId -> Map<synergyId, {id, name, maxStrength}>
+  const persSynergyMap = new Map(); // personalityId -> [{id, name, strength}]
+  const persCombosMap = new Map();  // personalityId -> [combo objects]
+
+  const pushCombo = (pid, combo) => {
+    if (!pid) return;
+    if (!persCombosMap.has(pid)) persCombosMap.set(pid, []);
+    persCombosMap.get(pid).push(combo);
+  };
 
   for (const syn of schemaSynergyRaw) {
     const name = jpLimtoUI.get(syn.nameKey) || syn.id;
@@ -327,18 +354,158 @@ function main() {
       memberSet.add(pid);
       strengthByMember.set(pid, Math.max(strengthByMember.get(pid) || 0, str || 1));
     };
+
     for (const link of (syn.links || [])) {
-      if (link.a?.personalityId) addMember(link.a.personalityId, link.strength);
-      if (link.b?.personalityId) addMember(link.b.personalityId, link.strength);
-      if (Array.isArray(link.a?.memberIds)) link.a.memberIds.forEach(id => addMember(id, link.strength));
-      if (Array.isArray(link.b?.memberIds)) link.b.memberIds.forEach(id => addMember(id, link.strength));
+      const str = link.strength || 1;
+      const mutual = Boolean(link.mutual);
+      const mode = link.mode || 'personality';
+      const a = link.a || {};
+      const b = link.b || {};
+
+      if (a.personalityId) addMember(a.personalityId, str);
+      if (b.personalityId) addMember(b.personalityId, str);
+      if (Array.isArray(a.memberIds)) a.memberIds.forEach(id => addMember(id, str));
+      if (Array.isArray(b.memberIds)) b.memberIds.forEach(id => addMember(id, str));
+
+      // Case 1: Direct personality <-> personality link
+      if (a.personalityId && b.personalityId) {
+        pushCombo(a.personalityId, {
+          type: 'partner',
+          strength: str,
+          mutual,
+          mode,
+          setId: syn.id,
+          setName: name,
+          partnerId: b.personalityId,
+        });
+        pushCombo(b.personalityId, {
+          type: 'partner',
+          strength: str,
+          mutual,
+          mode,
+          setId: syn.id,
+          setName: name,
+          partnerId: a.personalityId,
+        });
+      }
+      // Case 2: Personality <-> E.G.O link
+      else if (a.personalityId && b.egoId) {
+        const ego = jpEgoMap.get(b.egoId) || { id: b.egoId, name: String(b.egoId), sinnerName: '' };
+        pushCombo(a.personalityId, {
+          type: 'ego',
+          strength: str,
+          mutual,
+          mode,
+          setId: syn.id,
+          setName: name,
+          ego,
+        });
+      }
+      else if (a.egoId && b.personalityId) {
+        const ego = jpEgoMap.get(a.egoId) || { id: a.egoId, name: String(a.egoId), sinnerName: '' };
+        pushCombo(b.personalityId, {
+          type: 'ego',
+          strength: str,
+          mutual,
+          mode,
+          setId: syn.id,
+          setName: name,
+          ego,
+        });
+      }
+      // Case 3: E.G.O <-> Faction members
+      else if (a.egoId && Array.isArray(b.memberIds)) {
+        const ego = jpEgoMap.get(a.egoId) || { id: a.egoId, name: String(a.egoId), sinnerName: '' };
+        for (const mid of b.memberIds) {
+          pushCombo(mid, {
+            type: 'ego',
+            strength: str,
+            mutual,
+            mode,
+            setId: syn.id,
+            setName: name,
+            ego,
+          });
+        }
+      }
+      // Case 4: Personality <-> Faction (memberIds)
+      else if (a.personalityId && Array.isArray(b.memberIds)) {
+        const factionName = assocNameMap.get(b.code) || name;
+        const others = b.memberIds.filter(id => id !== a.personalityId);
+        pushCombo(a.personalityId, {
+          type: 'faction_core',
+          strength: str,
+          mutual,
+          mode,
+          setId: syn.id,
+          setName: name,
+          factionName,
+          memberIds: b.memberIds,
+        });
+        // Skip noisy weak 1-way giant umbrella tags (e.g. 62 Fixers pointing back to 11017)
+        const isNoisyUmbrella = str === 1 && !mutual && b.memberIds.length > 12;
+        if (!isNoisyUmbrella) {
+          for (const mid of others) {
+            pushCombo(mid, {
+              type: 'faction_member',
+              strength: str,
+              mutual,
+              mode,
+              setId: syn.id,
+              setName: name,
+              factionName,
+              partnerId: a.personalityId,
+              memberIds: b.memberIds,
+            });
+          }
+        }
+      }
     }
+
     const members = [...memberSet].sort((a, b) => a - b);
     synergies.push({ id: syn.id, name, members });
     for (const pid of members) {
       if (!persSynergyMap.has(pid)) persSynergyMap.set(pid, []);
       persSynergyMap.get(pid).push({ id: syn.id, name, strength: strengthByMember.get(pid) || 1 });
     }
+  }
+
+  // Deduplicate and sort combos per identity
+  const typePriority = { partner: 0, ego: 1, faction_core: 2, faction_member: 3 };
+  function finalizeCombos(pid) {
+    const raw = persCombosMap.get(pid) || [];
+    const seen = new Map();
+    for (const c of raw) {
+      const key = c.type === 'partner' ? `p:${c.partnerId}`
+        : c.type === 'ego' ? `e:${c.ego.id}`
+        : c.type === 'faction_core' ? `fc:${c.factionName}`
+        : `fm:${c.partnerId}:${c.factionName}`;
+      const prev = seen.get(key);
+      if (!prev || c.strength > prev.strength || (c.strength === prev.strength && c.mutual && !prev.mutual)) {
+        seen.set(key, c);
+      }
+    }
+    // If a direct 'partner' entry already exists for partnerId X, merge max strength & drop redundant 'faction_member'
+    const directPartnerMap = new Map();
+    for (const c of seen.values()) {
+      if (c.type === 'partner') directPartnerMap.set(c.partnerId, c);
+    }
+    const list = [];
+    for (const c of seen.values()) {
+      if (c.type === 'faction_member' && directPartnerMap.has(c.partnerId)) {
+        const dp = directPartnerMap.get(c.partnerId);
+        if (c.strength > dp.strength) dp.strength = c.strength;
+        if (c.mutual) dp.mutual = true;
+        continue;
+      }
+      list.push(c);
+    }
+    list.sort((a, b) =>
+      (b.strength - a.strength) ||
+      ((b.mutual ? 1 : 0) - (a.mutual ? 1 : 0)) ||
+      (typePriority[a.type] - typePriority[b.type])
+    );
+    return list;
   }
 
   // 6. Helper to extract final (Uptie 4) skill stats
@@ -436,6 +603,7 @@ function main() {
       defenseSkills: defSkills,
       associations: assocList,
       synergies: persSynergyMap.get(id) || [],
+      combos: finalizeCombos(id),
       resist,
       speed: [minSpeed, maxSpeed],
       hpBase: p.hp?.defaultStat ?? null,

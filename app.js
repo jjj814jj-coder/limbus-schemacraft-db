@@ -40,6 +40,7 @@
     atkMode: 'OR',      // 'OR' | 'AND' | 'ONLY'
     costs: new Set(),   // multi-select cost 0..6 (always OR)
     sinners: new Set(), // multi-select sinnerId (always OR)
+    comboFilter: null,  // { label: string, ids: Set<number> } | null
     sort: 'date_desc',
     groupBySinner: false,
   };
@@ -237,12 +238,18 @@
     state.atkTypes.clear();
     state.costs.clear();
     state.sinners.clear();
+    state.comboFilter = null;
     document.querySelectorAll('.filter-chip.active').forEach(b => b.classList.remove('active'));
     render();
   }
 
   // --- Filtering Logic ---
   function matchesFilters(item) {
+    // 0. Optional quick combo set filter (triggered from detail modal)
+    if (state.comboFilter && !state.comboFilter.ids.has(item.id)) {
+      return false;
+    }
+
     // 1. Sinner filter (multi-select OR)
     if (state.sinners.size > 0 && !state.sinners.has(item.sinnerId)) {
       return false;
@@ -315,6 +322,29 @@
     return arr;
   }
 
+  const STR_LABEL = { 3: '強', 2: '中', 1: '弱' };
+
+  function formatComboShort(c) {
+    const strTag = `<span class="str-badge str-${c.strength}">${STR_LABEL[c.strength] || '弱'}</span>`;
+    if (c.type === 'partner') {
+      const p = ID_MAP.get(c.partnerId);
+      const label = p ? `${p.sinnerName}・${p.title}` : `#${c.partnerId}`;
+      return { html: `<div class="combo-line" title="推奨組み合わせ: ${escapeHtml(label)}">${strTag}<span class="combo-text">${escapeHtml(label)}</span></div>` };
+    }
+    if (c.type === 'ego') {
+      const label = `「${c.ego.name}」`;
+      return { html: `<div class="combo-line" title="推奨E.G.O: ${escapeHtml(c.ego.name)} (${escapeHtml(c.ego.sinnerName)})">${strTag}<span class="ego-tag">EGO</span><span class="combo-text">${escapeHtml(label)}</span></div>` };
+    }
+    if (c.type === 'faction_core') {
+      const cnt = (c.memberIds || []).length;
+      const label = `${c.factionName} 所属 (${cnt}名)`;
+      return { html: `<div class="combo-line" title="推奨所属編成: ${escapeHtml(label)}">${strTag}<span class="combo-text">${escapeHtml(label)}</span></div>` };
+    }
+    const leader = ID_MAP.get(c.partnerId);
+    const label = leader ? `${leader.sinnerName}・${leader.title}` : c.factionName;
+    return { html: `<div class="combo-line" title="推奨組み合わせ (${escapeHtml(c.factionName)}): ${escapeHtml(label)}">${strTag}<span class="combo-text">${escapeHtml(label)}</span></div>` };
+  }
+
   // --- Card HTML ---
   function renderCard(item) {
     const rarityStr = '0'.repeat(item.rank || 1);
@@ -331,9 +361,21 @@
         }).join('')
       : '<span class="kw-none">属性なし</span>';
 
-    const synHtml = item.synergies.length > 0
-      ? `<div class="card-synergy-preview" title="${escapeHtml(item.synergies.map(s => s.name).join(' / '))}">シナジー: ${escapeHtml(item.synergies.map(s => s.name).join('・'))}</div>`
-      : '';
+    const combos = item.combos || [];
+    let comboHtml = '';
+    if (combos.length > 0) {
+      const top = combos.slice(0, 2).map(c => formatComboShort(c).html).join('');
+      const more = combos.length > 2 ? `<span class="card-combos-more">+${combos.length - 2}件</span>` : '';
+      comboHtml = `
+        <div class="card-combos">
+          <div class="card-combos-head">
+            <span>推奨組み合わせ</span>
+            ${more}
+          </div>
+          ${top}
+        </div>
+      `;
+    }
 
     const seasonCls = item.seasonCode === 'walpurgis' ? 'season-tag walpurgis' : 'season-tag';
 
@@ -353,7 +395,7 @@
           <div class="card-sinner">${escapeHtml(item.sinnerName)}</div>
           <div class="card-title">${escapeHtml(item.title)}</div>
           <div class="card-keywords">${kwHtml}</div>
-          ${synHtml}
+          ${comboHtml}
         </div>
       </article>
     `;
@@ -363,6 +405,9 @@
     elClearSinners.classList.toggle('hidden', state.sinners.size === 0);
     elClearCosts.classList.toggle('hidden', state.costs.size === 0);
     const pills = [];
+    if (state.comboFilter) {
+      pills.push(`推奨組: ${state.comboFilter.label}`);
+    }
     if (state.keywords.size > 0) {
       const names = [...state.keywords].map(k => KW_META.get(k)?.jp || k).join(state.kwMode === 'AND' ? ' + ' : ' / ');
       pills.push(`属性(${state.kwMode}): ${names}`);
@@ -478,27 +523,83 @@
       `;
     }).join('');
 
-    const synHtml = item.synergies.length > 0
-      ? item.synergies.map(s => {
-          const full = SYN_MAP.get(s.id);
-          const members = (full?.members || []).map(mid => ID_MAP.get(mid)).filter(Boolean);
-          return `
-            <div class="synergy-card">
-              <div class="synergy-card-head">
-                <span class="synergy-name">${escapeHtml(s.name)}</span>
-                <span class="group-count">${members.length} 名</span>
-              </div>
+    const combos = item.combos || [];
+    const comboCardsHtml = combos.length > 0
+      ? combos.map((c, idx) => {
+          const strBadge = `<span class="str-badge str-${c.strength}">${STR_LABEL[c.strength] || '弱'}</span>`;
+          let kindText = c.mutual ? '相互連動' : '連動';
+          let heading = c.setName;
+          let bodyHtml = '';
+          let filterIds = null;
+          let filterLabel = c.setName;
+
+          if (c.type === 'partner') {
+            const p = ID_MAP.get(c.partnerId);
+            kindText = c.mutual ? '相互ペア' : '相性ペア';
+            filterIds = [item.id, c.partnerId];
+            if (p) {
+              bodyHtml = `
+                <div class="synergy-members">
+                  <button type="button" class="synergy-member-btn" data-jump-id="${p.id}">
+                    [C${p.cost}] ${escapeHtml(p.sinnerName)}・${escapeHtml(p.title)}
+                  </button>
+                </div>
+              `;
+            }
+          } else if (c.type === 'ego') {
+            kindText = '専用E.G.O連動';
+            bodyHtml = `
               <div class="synergy-members">
+                <span class="ego-tag" style="font-size:11px;padding:3px 7px">E.G.O</span>
+                <span style="font-size:13px;font-weight:700;color:#efe6ff">
+                  「${escapeHtml(c.ego.name)}」（${escapeHtml(c.ego.sinnerName)}）
+                </span>
+              </div>
+            `;
+          } else if (c.type === 'faction_core' || c.type === 'faction_member') {
+            const members = (c.memberIds || []).map(mid => ID_MAP.get(mid)).filter(Boolean);
+            const leader = c.partnerId ? ID_MAP.get(c.partnerId) : null;
+            kindText = c.type === 'faction_core' ? '所属シナジー核' : '所属編成';
+            heading = c.type === 'faction_core'
+              ? `${c.factionName} 所属の人格と編成（${members.length}名）`
+              : `${c.factionName} 編成（核：${leader ? leader.sinnerName + '・' + leader.title : c.setName}）`;
+            filterIds = [...new Set([item.id, ...(c.partnerId ? [c.partnerId] : []), ...(c.memberIds || [])])];
+            filterLabel = c.factionName;
+            bodyHtml = `
+              <div class="synergy-members">
+                ${leader && !members.some(m => m.id === leader.id) ? `
+                  <button type="button" class="synergy-member-btn" data-jump-id="${leader.id}">
+                    ★ [C${leader.cost}] ${escapeHtml(leader.sinnerName)}・${escapeHtml(leader.title)}
+                  </button>
+                ` : ''}
                 ${members.map(m => `
                   <button type="button" class="synergy-member-btn ${m.id === item.id ? 'is-current' : ''}" data-jump-id="${m.id}">
-                    [C${m.cost}] ${escapeHtml(m.sinnerName)}・${escapeHtml(m.title)}
+                    ${leader && m.id === leader.id ? '★ ' : ''}[C${m.cost}] ${escapeHtml(m.sinnerName)}・${escapeHtml(m.title)}
                   </button>
                 `).join('')}
               </div>
+            `;
+          }
+
+          const filterBtn = filterIds
+            ? `<button type="button" class="combo-filter-btn" data-filter-idx="${idx}">一覧で表示</button>`
+            : '';
+
+          return `
+            <div class="synergy-card">
+              <div class="synergy-card-head">
+                <div class="combo-meta-tags">
+                  ${strBadge}
+                  <span class="combo-kind-tag">${escapeHtml(kindText)}</span>
+                  <span class="synergy-name">${escapeHtml(heading)}</span>
+                </div>
+                ${filterBtn}
+              </div>
+              ${bodyHtml}
             </div>
           `;
         }).join('')
-      : '<div class="kw-none">該当するスキーマ構築シナジーはありません。</div>';
+      : '<div class="kw-none">公式データに登録された特定の推奨組み合わせはありません（同じ属性・体系で自由に組めます）。</div>';
 
     const assocText = item.associations.map(a => a.name).join(' / ') || '—';
 
@@ -543,13 +644,36 @@
       </div>
 
       <div class="modal-section">
-        <h3>スキーマ構築（自走棋）シナジー</h3>
-        ${synHtml}
+        <h3>推奨組み合わせ（公式スキル相性）</h3>
+        <p class="combo-note">※ 自走棋の追加バフではなく、人格・E.G.O本来のスキルやパッシブが連動しやすい公式の推奨組み合わせです（強／中／弱は相性の強さ目安）。</p>
+        ${comboCardsHtml}
       </div>
     `;
 
     elModalBody.querySelectorAll('[data-jump-id]').forEach(btn => {
       btn.addEventListener('click', () => openModal(Number(btn.dataset.jumpId)));
+    });
+
+    elModalBody.querySelectorAll('[data-filter-idx]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const c = combos[Number(btn.dataset.filterIdx)];
+        if (!c) return;
+        const ids = new Set([item.id]);
+        if (c.partnerId) ids.add(c.partnerId);
+        if (Array.isArray(c.memberIds)) c.memberIds.forEach(mid => ids.add(mid));
+        // Clear other filters and show the recommended combo group cleanly
+        state.search = '';
+        elSearch.value = '';
+        elClearSearch.classList.add('hidden');
+        state.keywords.clear();
+        state.atkTypes.clear();
+        state.costs.clear();
+        state.sinners.clear();
+        document.querySelectorAll('.filter-chip.active').forEach(b => b.classList.remove('active'));
+        state.comboFilter = { label: c.factionName || c.setName, ids };
+        closeModal();
+        render();
+      });
     });
 
     elModal.classList.remove('hidden');

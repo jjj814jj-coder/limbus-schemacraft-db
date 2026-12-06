@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T18:12:47.360Z",
+    "generatedAt": "2026-12-06T18:16:52.920Z",
     "totalIdentities": 197,
     "sinners": [
       {
@@ -764,6 +764,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 0.5,
@@ -864,6 +865,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 1,
@@ -988,6 +990,44 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "wedge-office",
+          "setName": "楔事務所",
+          "partnerId": 10316
+        },
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "wedge-office",
+          "setName": "楔事務所",
+          "partnerId": 11017
+        },
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "wedge-dawn-office",
+          "setName": "楔事務所 + 夜明事務所",
+          "partnerId": 11216
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "wedge-dawn-office",
+          "setName": "楔事務所 + 夜明事務所",
+          "partnerId": 10216
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -1098,6 +1138,108 @@
           "id": "fixer",
           "name": "フィクサー",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "wedge-office",
+          "setName": "楔事務所",
+          "partnerId": 10316
+        },
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "wedge-office",
+          "setName": "楔事務所",
+          "partnerId": 11116
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": false,
+          "mode": "personality",
+          "setId": "wedge-dawn-office",
+          "setName": "楔事務所 + 夜明事務所",
+          "partnerId": 10216
+        },
+        {
+          "type": "faction_core",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "fixer",
+          "setName": "フィクサー",
+          "factionName": "フィクサー",
+          "memberIds": [
+            10102,
+            10105,
+            10108,
+            10112,
+            10203,
+            10205,
+            10206,
+            10209,
+            10210,
+            10213,
+            10216,
+            10303,
+            10305,
+            10311,
+            10316,
+            10402,
+            10407,
+            10408,
+            10502,
+            10505,
+            10510,
+            10511,
+            10604,
+            10607,
+            10608,
+            10610,
+            10611,
+            10615,
+            10616,
+            10702,
+            10706,
+            10708,
+            10709,
+            10711,
+            10803,
+            10806,
+            10807,
+            10809,
+            10810,
+            10813,
+            10905,
+            10906,
+            10907,
+            10908,
+            10910,
+            11003,
+            11007,
+            11008,
+            11009,
+            11010,
+            11011,
+            11017,
+            11104,
+            11105,
+            11106,
+            11108,
+            11116,
+            11202,
+            11205,
+            11206,
+            11211,
+            11216
+          ]
         }
       ],
       "resist": {
@@ -1212,6 +1354,35 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "wedge-office",
+          "setName": "楔事務所",
+          "partnerId": 11017
+        },
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "wedge-office",
+          "setName": "楔事務所",
+          "partnerId": 11116
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": false,
+          "mode": "personality",
+          "setId": "wedge-dawn-office",
+          "setName": "楔事務所 + 夜明事務所",
+          "partnerId": 10216
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -1316,6 +1487,46 @@
           "id": "le-rouge",
           "name": "ル・ルージュ",
           "strength": 3
+        }
+      ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "le-rouge",
+          "setName": "ル・ルージュ",
+          "partnerId": 11016
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "le-rouge",
+          "setName": "ル・ルージュ",
+          "factionName": "ル・ルージュ",
+          "partnerId": 10816,
+          "memberIds": [
+            10717,
+            10816,
+            11016
+          ]
+        },
+        {
+          "type": "faction_core",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "le-rouge",
+          "setName": "ル・ルージュ",
+          "factionName": "ル・ルージュ",
+          "memberIds": [
+            10717,
+            10816,
+            11016
+          ]
         }
       ],
       "resist": {
@@ -1448,6 +1659,23 @@
           "strength": 3
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "le-noir",
+          "setName": "ル・ノワール",
+          "factionName": "ル・ノワール",
+          "partnerId": 10315,
+          "memberIds": [
+            10315,
+            10416,
+            10617
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -1578,6 +1806,46 @@
           "strength": 3
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "le-rouge",
+          "setName": "ル・ルージュ",
+          "partnerId": 10717
+        },
+        {
+          "type": "faction_core",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "le-rouge",
+          "setName": "ル・ルージュ",
+          "factionName": "ル・ルージュ",
+          "memberIds": [
+            10717,
+            10816,
+            11016
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "le-rouge",
+          "setName": "ル・ルージュ",
+          "factionName": "ル・ルージュ",
+          "partnerId": 10816,
+          "memberIds": [
+            10717,
+            10816,
+            11016
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -1684,6 +1952,22 @@
           "strength": 3
         }
       ],
+      "combos": [
+        {
+          "type": "faction_core",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "le-noir",
+          "setName": "ル・ノワール",
+          "factionName": "ル・ノワール",
+          "memberIds": [
+            10315,
+            10416,
+            10617
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -1780,6 +2064,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -1898,6 +2183,52 @@
           "strength": 3
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "le-rouge",
+          "setName": "ル・ルージュ",
+          "factionName": "ル・ルージュ",
+          "partnerId": 11016,
+          "memberIds": [
+            10717,
+            10816,
+            11016
+          ]
+        },
+        {
+          "type": "faction_core",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "le-rouge",
+          "setName": "ル・ルージュ",
+          "factionName": "ル・ルージュ",
+          "memberIds": [
+            10717,
+            10816,
+            11016
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "le-rouge",
+          "setName": "ル・ルージュ",
+          "factionName": "ル・ルージュ",
+          "partnerId": 10717,
+          "memberIds": [
+            10717,
+            10816,
+            11016
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -2002,6 +2333,23 @@
           "id": "le-noir",
           "name": "ル・ノワール",
           "strength": 3
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "le-noir",
+          "setName": "ル・ノワール",
+          "factionName": "ル・ノワール",
+          "partnerId": 10315,
+          "memberIds": [
+            10315,
+            10416,
+            10617
+          ]
         }
       ],
       "resist": {
@@ -2111,6 +2459,43 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_core",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "cinq",
+          "setName": "センク協会",
+          "factionName": "センク",
+          "memberIds": [
+            10305,
+            10311,
+            10511,
+            10616,
+            11008,
+            11106
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "cinq",
+          "setName": "センク協会",
+          "factionName": "センク",
+          "partnerId": 11106,
+          "memberIds": [
+            10305,
+            10311,
+            10511,
+            10616,
+            11008,
+            11106
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -2215,6 +2600,39 @@
           "id": "ego-equipment",
           "name": "E.G.O装備",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ego-equipment",
+          "setName": "E.G.O装備",
+          "factionName": "E.G.O装備",
+          "partnerId": 11215,
+          "memberIds": [
+            10110,
+            10111,
+            10113,
+            10116,
+            10207,
+            10211,
+            10307,
+            10312,
+            10410,
+            10412,
+            10414,
+            10514,
+            10705,
+            10805,
+            10913,
+            11006,
+            11107,
+            11214,
+            11215
+          ]
         }
       ],
       "resist": {
@@ -2341,6 +2759,49 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "wedge-dawn-office",
+          "setName": "楔事務所 + 夜明事務所",
+          "partnerId": 11116
+        },
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "dawn-office",
+          "setName": "夜明事務所",
+          "partnerId": 10216
+        },
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "dawn-office",
+          "setName": "夜明事務所",
+          "partnerId": 11009
+        },
+        {
+          "type": "faction_core",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "dawn-office",
+          "setName": "夜明事務所",
+          "factionName": "夜明事務所",
+          "memberIds": [
+            10216,
+            11009,
+            11216
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -2463,6 +2924,53 @@
           "id": "fixer",
           "name": "フィクサー",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "dawn-office",
+          "setName": "夜明事務所",
+          "partnerId": 11216
+        },
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "dawn-office",
+          "setName": "夜明事務所",
+          "partnerId": 11009
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "wedge-dawn-office",
+          "setName": "楔事務所 + 夜明事務所",
+          "partnerId": 11116
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": false,
+          "mode": "personality",
+          "setId": "wedge-dawn-office",
+          "setName": "楔事務所 + 夜明事務所",
+          "partnerId": 10316
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": false,
+          "mode": "personality",
+          "setId": "wedge-dawn-office",
+          "setName": "楔事務所 + 夜明事務所",
+          "partnerId": 11017
         }
       ],
       "resist": {
@@ -2597,6 +3105,57 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house",
+          "setName": "蜘蛛の巣",
+          "partnerId": 10415
+        },
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house-thumb",
+          "setName": "蜘蛛の巣の親指",
+          "partnerId": 10716
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "thumb-finger",
+          "setName": "親指",
+          "factionName": "親指",
+          "partnerId": 11013,
+          "memberIds": [
+            10512,
+            10716,
+            10916,
+            11013
+          ]
+        },
+        {
+          "type": "faction_core",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "thumb-finger",
+          "setName": "親指",
+          "factionName": "親指",
+          "memberIds": [
+            10512,
+            10716,
+            10916,
+            11013
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -2723,6 +3282,57 @@
           "id": "thumb-finger",
           "name": "親指",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house",
+          "setName": "蜘蛛の巣",
+          "partnerId": 10415
+        },
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house-thumb",
+          "setName": "蜘蛛の巣の親指",
+          "partnerId": 10916
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "thumb-finger",
+          "setName": "親指",
+          "factionName": "親指",
+          "partnerId": 11013,
+          "memberIds": [
+            10512,
+            10716,
+            10916,
+            11013
+          ]
+        },
+        {
+          "type": "faction_core",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "thumb-finger",
+          "setName": "親指",
+          "factionName": "親指",
+          "memberIds": [
+            10512,
+            10716,
+            10916,
+            11013
+          ]
         }
       ],
       "resist": {
@@ -2852,6 +3462,78 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "partnerId": 10508,
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
+        },
+        {
+          "type": "faction_core",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
+        },
+        {
+          "type": "ego",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "blade-lineage-chakyeong-hwido",
+          "setName": "剣契 + 着影揮刀",
+          "ego": {
+            "id": 20509,
+            "name": "着影揮刀",
+            "sinnerId": 5,
+            "sinnerName": "ムルソー"
+          }
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "partnerId": 10308,
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -2954,6 +3636,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -3075,6 +3758,97 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house",
+          "setName": "蜘蛛の巣",
+          "partnerId": 10415
+        },
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house-middle",
+          "setName": "蜘蛛の巣の中指",
+          "partnerId": 10814
+        },
+        {
+          "type": "faction_member",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "partnerId": 10715,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_core",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger-spider-house",
+          "setName": "中指・蜘蛛の巣",
+          "factionName": "中指",
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "partnerId": 10507,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "partnerId": 11012,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -3187,6 +3961,124 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "faction_core",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "spider-house",
+          "setName": "蜘蛛の巣",
+          "factionName": "蜘蛛の巣",
+          "memberIds": [
+            10115,
+            10215,
+            10314,
+            10415,
+            10614,
+            10716,
+            10814,
+            10916,
+            11015,
+            11115
+          ]
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house",
+          "setName": "蜘蛛の巣",
+          "partnerId": 10115
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house",
+          "setName": "蜘蛛の巣",
+          "partnerId": 10314
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house",
+          "setName": "蜘蛛の巣",
+          "partnerId": 10814
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house",
+          "setName": "蜘蛛の巣",
+          "partnerId": 10614
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house",
+          "setName": "蜘蛛の巣",
+          "partnerId": 10215
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house",
+          "setName": "蜘蛛の巣",
+          "partnerId": 11015
+        },
+        {
+          "type": "ego",
+          "strength": 2,
+          "mutual": true,
+          "mode": "ego",
+          "setId": "ego-samcheon-daesegye",
+          "setName": "三千大世界",
+          "ego": {
+            "id": 20409,
+            "name": "三千大世界",
+            "sinnerId": 4,
+            "sinnerName": "良秀"
+          }
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": false,
+          "mode": "personality",
+          "setId": "spider-house",
+          "setName": "蜘蛛の巣",
+          "partnerId": 10716
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": false,
+          "mode": "personality",
+          "setId": "spider-house",
+          "setName": "蜘蛛の巣",
+          "partnerId": 10916
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": false,
+          "mode": "personality",
+          "setId": "spider-house",
+          "setName": "蜘蛛の巣",
+          "partnerId": 11115
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -3292,6 +4184,97 @@
           "id": "middle-finger-spider-house",
           "name": "中指・蜘蛛の巣",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_core",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "partnerId": 10507,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "partnerId": 10814,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger-spider-house",
+          "setName": "中指・蜘蛛の巣",
+          "factionName": "中指",
+          "partnerId": 11115,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "partnerId": 11012,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
         }
       ],
       "resist": {
@@ -3417,6 +4400,85 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "ring-finger-fauvism",
+          "setName": "薬指 野獣派",
+          "partnerId": 10515
+        },
+        {
+          "type": "faction_core",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ring-finger",
+          "setName": "薬指",
+          "factionName": "薬指 スチューデント",
+          "memberIds": [
+            10109,
+            10515,
+            11109
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ring-finger",
+          "setName": "薬指",
+          "factionName": "薬指",
+          "partnerId": 10614,
+          "memberIds": [
+            10109,
+            10215,
+            10515,
+            10614,
+            10915,
+            11109
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "ring-finger",
+          "setName": "薬指",
+          "factionName": "薬指",
+          "partnerId": 10215,
+          "memberIds": [
+            10109,
+            10215,
+            10515,
+            10614,
+            10915,
+            11109
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "ring-finger",
+          "setName": "薬指",
+          "factionName": "薬指",
+          "partnerId": 11109,
+          "memberIds": [
+            10109,
+            10215,
+            10515,
+            10614,
+            10915,
+            11109
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -3526,6 +4588,71 @@
           "id": "ring-finger-fauvism",
           "name": "薬指 野獣派",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "ring-finger-fauvism",
+          "setName": "薬指 野獣派",
+          "partnerId": 10915
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ring-finger",
+          "setName": "薬指",
+          "factionName": "薬指",
+          "partnerId": 10614,
+          "memberIds": [
+            10109,
+            10215,
+            10515,
+            10614,
+            10915,
+            11109
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "ring-finger",
+          "setName": "薬指",
+          "factionName": "薬指",
+          "partnerId": 10215,
+          "memberIds": [
+            10109,
+            10215,
+            10515,
+            10614,
+            10915,
+            11109
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "ring-finger",
+          "setName": "薬指",
+          "factionName": "薬指",
+          "partnerId": 11109,
+          "memberIds": [
+            10109,
+            10215,
+            10515,
+            10614,
+            10915,
+            11109
+          ]
         }
       ],
       "resist": {
@@ -3658,6 +4785,61 @@
           "id": "ring-finger",
           "name": "薬指",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house",
+          "setName": "蜘蛛の巣",
+          "partnerId": 10415
+        },
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house-ring",
+          "setName": "蜘蛛の巣の薬指",
+          "partnerId": 10215
+        },
+        {
+          "type": "faction_core",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ring-finger",
+          "setName": "薬指",
+          "factionName": "薬指",
+          "memberIds": [
+            10109,
+            10215,
+            10515,
+            10614,
+            10915,
+            11109
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "ring-finger",
+          "setName": "薬指",
+          "factionName": "薬指",
+          "partnerId": 11109,
+          "memberIds": [
+            10109,
+            10215,
+            10515,
+            10614,
+            10915,
+            11109
+          ]
         }
       ],
       "resist": {
@@ -3804,6 +4986,61 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house",
+          "setName": "蜘蛛の巣",
+          "partnerId": 10415
+        },
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house-ring",
+          "setName": "蜘蛛の巣の薬指",
+          "partnerId": 10614
+        },
+        {
+          "type": "faction_core",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "ring-finger",
+          "setName": "薬指",
+          "factionName": "薬指",
+          "memberIds": [
+            10109,
+            10215,
+            10515,
+            10614,
+            10915,
+            11109
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "ring-finger",
+          "setName": "薬指",
+          "factionName": "薬指",
+          "partnerId": 11109,
+          "memberIds": [
+            10109,
+            10215,
+            10515,
+            10614,
+            10915,
+            11109
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -3915,6 +5152,52 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "ego",
+          "strength": 3,
+          "mutual": true,
+          "mode": "ego",
+          "setId": "ego-aedd",
+          "setName": "AEDD",
+          "ego": {
+            "id": 21204,
+            "name": "AEDD",
+            "sinnerId": 12,
+            "sinnerName": "グレゴール"
+          }
+        },
+        {
+          "type": "faction_core",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ego-equipment",
+          "setName": "E.G.O装備",
+          "factionName": "E.G.O装備",
+          "memberIds": [
+            10110,
+            10111,
+            10113,
+            10116,
+            10207,
+            10211,
+            10307,
+            10312,
+            10410,
+            10412,
+            10414,
+            10514,
+            10705,
+            10805,
+            10913,
+            11006,
+            11107,
+            11214,
+            11215
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -4017,6 +5300,39 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ego-equipment",
+          "setName": "E.G.O装備",
+          "factionName": "E.G.O装備",
+          "partnerId": 11215,
+          "memberIds": [
+            10110,
+            10111,
+            10113,
+            10116,
+            10207,
+            10211,
+            10307,
+            10312,
+            10410,
+            10412,
+            10414,
+            10514,
+            10705,
+            10805,
+            10913,
+            11006,
+            11107,
+            11214,
+            11215
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -4117,6 +5433,39 @@
           "id": "ego-equipment",
           "name": "E.G.O装備",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ego-equipment",
+          "setName": "E.G.O装備",
+          "factionName": "E.G.O装備",
+          "partnerId": 11215,
+          "memberIds": [
+            10110,
+            10111,
+            10113,
+            10116,
+            10207,
+            10211,
+            10307,
+            10312,
+            10410,
+            10412,
+            10414,
+            10514,
+            10705,
+            10805,
+            10913,
+            11006,
+            11107,
+            11214,
+            11215
+          ]
         }
       ],
       "resist": {
@@ -4232,6 +5581,55 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house",
+          "setName": "蜘蛛の巣",
+          "partnerId": 10415
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": false,
+          "mode": "personality",
+          "setId": "index-finger",
+          "setName": "人差し指",
+          "partnerId": 10314
+        },
+        {
+          "type": "faction_core",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "index-finger",
+          "setName": "人差し指",
+          "factionName": "人差し指",
+          "memberIds": [
+            10115,
+            10214,
+            10314
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "index-finger",
+          "setName": "人差し指",
+          "factionName": "人差し指",
+          "partnerId": 10214,
+          "memberIds": [
+            10115,
+            10214,
+            10314
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -4336,6 +5734,69 @@
           "id": "ego-equipment",
           "name": "E.G.O装備",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ego-equipment",
+          "setName": "E.G.O装備",
+          "factionName": "E.G.O装備",
+          "partnerId": 11215,
+          "memberIds": [
+            10110,
+            10111,
+            10113,
+            10116,
+            10207,
+            10211,
+            10307,
+            10312,
+            10410,
+            10412,
+            10414,
+            10514,
+            10705,
+            10805,
+            10913,
+            11006,
+            11107,
+            11214,
+            11215
+          ]
+        },
+        {
+          "type": "faction_core",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "ego-equipment",
+          "setName": "E.G.O装備",
+          "factionName": "E.G.O装備",
+          "memberIds": [
+            10110,
+            10111,
+            10113,
+            10116,
+            10207,
+            10211,
+            10307,
+            10312,
+            10410,
+            10412,
+            10414,
+            10514,
+            10705,
+            10805,
+            10913,
+            11006,
+            11107,
+            11214,
+            11215
+          ]
         }
       ],
       "resist": {
@@ -4450,6 +5911,17 @@
           "id": "spider-house",
           "name": "蜘蛛の巣",
           "strength": 3
+        }
+      ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house",
+          "setName": "蜘蛛の巣",
+          "partnerId": 10415
         }
       ],
       "resist": {
@@ -4585,6 +6057,97 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house",
+          "setName": "蜘蛛の巣",
+          "partnerId": 10415
+        },
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house-middle",
+          "setName": "蜘蛛の巣の中指",
+          "partnerId": 11115
+        },
+        {
+          "type": "faction_member",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "partnerId": 10715,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_core",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "partnerId": 10507,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "partnerId": 11012,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -4708,6 +6271,55 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "spider-house",
+          "setName": "蜘蛛の巣",
+          "partnerId": 10415
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": false,
+          "mode": "personality",
+          "setId": "index-finger",
+          "setName": "人差し指",
+          "partnerId": 10115
+        },
+        {
+          "type": "faction_core",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "index-finger",
+          "setName": "人差し指",
+          "factionName": "人差し指",
+          "memberIds": [
+            10115,
+            10214,
+            10314
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "index-finger",
+          "setName": "人差し指",
+          "factionName": "人差し指",
+          "partnerId": 10214,
+          "memberIds": [
+            10115,
+            10214,
+            10314
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -4809,6 +6421,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -4911,6 +6524,52 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_core",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "index-finger",
+          "setName": "人差し指",
+          "factionName": "人差し指",
+          "memberIds": [
+            10115,
+            10214,
+            10314
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "index-finger",
+          "setName": "人差し指",
+          "factionName": "人差し指",
+          "partnerId": 10115,
+          "memberIds": [
+            10115,
+            10214,
+            10314
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "index-finger",
+          "setName": "人差し指",
+          "factionName": "人差し指",
+          "partnerId": 10314,
+          "memberIds": [
+            10115,
+            10214,
+            10314
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -5007,6 +6666,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -5107,6 +6767,17 @@
           "id": "black-beast-hongyuan-lord",
           "name": "黒獣 + 鴻園の君主 ホンル",
           "strength": 3
+        }
+      ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 10613
         }
       ],
       "resist": {
@@ -5215,6 +6886,17 @@
           "strength": 3
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 10613
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -5321,6 +7003,17 @@
           "strength": 3
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 10613
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -5417,6 +7110,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -5523,6 +7217,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -5630,6 +7325,47 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "la-mancha-land",
+          "setName": "ラ・マンチャランド",
+          "partnerId": 10911
+        },
+        {
+          "type": "faction_core",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "la-mancha-land",
+          "setName": "ラ・マンチャランド",
+          "factionName": "ラ・マンチャランド",
+          "memberIds": [
+            10310,
+            10513,
+            10911,
+            11111,
+            11210
+          ]
+        },
+        {
+          "type": "ego",
+          "strength": 1,
+          "mutual": false,
+          "mode": "sharedState",
+          "setId": "la-mancha-land-mircalla",
+          "setName": "ラ・マンチャランド + 渇望-ミルカラ",
+          "ego": {
+            "id": 20307,
+            "name": "渇望-ミルカラ",
+            "sinnerId": 3,
+            "sinnerName": "ドンキホーテ"
+          }
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -5730,6 +7466,28 @@
           "id": "w-corp",
           "name": "W社",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "w-corp",
+          "setName": "W社",
+          "factionName": "W社",
+          "partnerId": 11110,
+          "memberIds": [
+            10106,
+            10202,
+            10302,
+            10405,
+            10503,
+            10606,
+            10713,
+            11110
+          ]
         }
       ],
       "resist": {
@@ -5846,6 +7604,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -5958,6 +7717,62 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": false,
+          "mode": "personality",
+          "setId": "n-corp-ego",
+          "setName": "N社E.G.O",
+          "partnerId": 10113
+        },
+        {
+          "type": "ego",
+          "strength": 2,
+          "mutual": true,
+          "mode": "sharedState",
+          "setId": "ego-gyeongmyeol-gyeongoe",
+          "setName": "軽蔑、畏敬",
+          "ego": {
+            "id": 20407,
+            "name": "軽蔑、畏敬",
+            "sinnerId": 4,
+            "sinnerName": "良秀"
+          }
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ego-equipment",
+          "setName": "E.G.O装備",
+          "factionName": "E.G.O装備",
+          "partnerId": 11215,
+          "memberIds": [
+            10110,
+            10111,
+            10113,
+            10116,
+            10207,
+            10211,
+            10307,
+            10312,
+            10410,
+            10412,
+            10414,
+            10514,
+            10705,
+            10805,
+            10913,
+            11006,
+            11107,
+            11214,
+            11215
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -6062,6 +7877,17 @@
           "id": "black-beast-hongyuan-lord",
           "name": "黒獣 + 鴻園の君主 ホンル",
           "strength": 3
+        }
+      ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 10613
         }
       ],
       "resist": {
@@ -6177,6 +8003,26 @@
           "id": "black-beast-horse-family-ga",
           "name": "黒獣 - 午 筆頭 イサン + 家主候補 イシュメール",
           "strength": 3
+        }
+      ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 10613
+        },
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-horse-family-ga",
+          "setName": "黒獣 - 午 筆頭 イサン + 家主候補 イシュメール",
+          "partnerId": 10812
         }
       ],
       "resist": {
@@ -6302,6 +8148,141 @@
           "strength": 3
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 10413
+        },
+        {
+          "type": "ego",
+          "strength": 3,
+          "mutual": true,
+          "mode": "ego",
+          "setId": "ego-ohyeol-eupru",
+          "setName": "汚血泣涙",
+          "ego": {
+            "id": 20608,
+            "name": "汚血泣涙",
+            "sinnerId": 6,
+            "sinnerName": "ホンル"
+          }
+        },
+        {
+          "type": "faction_core",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "factionName": "黒獣",
+          "memberIds": [
+            10114,
+            10212,
+            10313,
+            10411,
+            10714,
+            10912,
+            11014,
+            11112,
+            11212
+          ]
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 10114
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 10212
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 10411
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 11112
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 10912
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 11212
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 10313
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 10714
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 11014
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 10812
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -6401,6 +8382,26 @@
           "id": "t-corp",
           "name": "T社",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": false,
+          "mode": "sharedState",
+          "setId": "t-corp",
+          "setName": "T社",
+          "partnerId": 10309
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": false,
+          "mode": "sharedState",
+          "setId": "t-corp",
+          "setName": "T社",
+          "partnerId": 10909
         }
       ],
       "resist": {
@@ -6517,6 +8518,39 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ego-equipment",
+          "setName": "E.G.O装備",
+          "factionName": "E.G.O装備",
+          "partnerId": 11215,
+          "memberIds": [
+            10110,
+            10111,
+            10113,
+            10116,
+            10207,
+            10211,
+            10307,
+            10312,
+            10410,
+            10412,
+            10414,
+            10514,
+            10705,
+            10805,
+            10913,
+            11006,
+            11107,
+            11214,
+            11215
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -6623,6 +8657,53 @@
           "id": "ego-equipment",
           "name": "E.G.O装備",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "ego",
+          "strength": 3,
+          "mutual": true,
+          "mode": "ego",
+          "setId": "ego-love-and-hate",
+          "setName": "愛と憎悪の名の下に",
+          "ego": {
+            "id": 20309,
+            "name": "愛と憎悪の名の下に",
+            "sinnerId": 3,
+            "sinnerName": "ドンキホーテ"
+          }
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ego-equipment",
+          "setName": "E.G.O装備",
+          "factionName": "E.G.O装備",
+          "partnerId": 11215,
+          "memberIds": [
+            10110,
+            10111,
+            10113,
+            10116,
+            10207,
+            10211,
+            10307,
+            10312,
+            10410,
+            10412,
+            10414,
+            10514,
+            10705,
+            10805,
+            10913,
+            11006,
+            11107,
+            11214,
+            11215
+          ]
         }
       ],
       "resist": {
@@ -6738,6 +8819,62 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "ego",
+          "strength": 3,
+          "mutual": true,
+          "mode": "ego",
+          "setId": "ego-hyungtan",
+          "setName": "凶弾",
+          "ego": {
+            "id": 20107,
+            "name": "凶弾",
+            "sinnerId": 1,
+            "sinnerName": "イサン"
+          }
+        },
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": false,
+          "mode": "personality",
+          "setId": "n-corp-ego",
+          "setName": "N社E.G.O",
+          "partnerId": 10412
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ego-equipment",
+          "setName": "E.G.O装備",
+          "factionName": "E.G.O装備",
+          "partnerId": 11215,
+          "memberIds": [
+            10110,
+            10111,
+            10113,
+            10116,
+            10207,
+            10211,
+            10307,
+            10312,
+            10410,
+            10412,
+            10414,
+            10514,
+            10705,
+            10805,
+            10913,
+            11006,
+            11107,
+            11214,
+            11215
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -6841,6 +8978,55 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "faction_core",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "thumb-finger",
+          "setName": "親指",
+          "factionName": "親指",
+          "memberIds": [
+            10512,
+            10716,
+            10916,
+            11013
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "thumb-finger",
+          "setName": "親指",
+          "factionName": "親指",
+          "partnerId": 10716,
+          "memberIds": [
+            10512,
+            10716,
+            10916,
+            11013
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "thumb-finger",
+          "setName": "親指",
+          "factionName": "親指",
+          "partnerId": 10916,
+          "memberIds": [
+            10512,
+            10716,
+            10916,
+            11013
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 0.5,
@@ -6942,6 +9128,56 @@
           "id": "thumb-finger",
           "name": "親指",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "thumb-finger",
+          "setName": "親指",
+          "factionName": "親指",
+          "partnerId": 11013,
+          "memberIds": [
+            10512,
+            10716,
+            10916,
+            11013
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "thumb-finger",
+          "setName": "親指",
+          "factionName": "親指",
+          "partnerId": 10716,
+          "memberIds": [
+            10512,
+            10716,
+            10916,
+            11013
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "thumb-finger",
+          "setName": "親指",
+          "factionName": "親指",
+          "partnerId": 10916,
+          "memberIds": [
+            10512,
+            10716,
+            10916,
+            11013
+          ]
         }
       ],
       "resist": {
@@ -7054,6 +9290,26 @@
           "id": "black-beast-horse-family-ga",
           "name": "黒獣 - 午 筆頭 イサン + 家主候補 イシュメール",
           "strength": 3
+        }
+      ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-horse-family-ga",
+          "setName": "黒獣 - 午 筆頭 イサン + 家主候補 イシュメール",
+          "partnerId": 10114
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 10613
         }
       ],
       "resist": {
@@ -7185,6 +9441,17 @@
           "strength": 3
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 10613
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -7290,6 +9557,17 @@
           "id": "black-beast-hongyuan-lord",
           "name": "黒獣 + 鴻園の君主 ホンル",
           "strength": 3
+        }
+      ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 10613
         }
       ],
       "resist": {
@@ -7399,6 +9677,17 @@
           "strength": 3
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 10613
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -7495,6 +9784,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -7625,6 +9915,97 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "partnerId": 10715,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "partnerId": 10507,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "partnerId": 10814,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger-spider-house",
+          "setName": "中指・蜘蛛の巣",
+          "factionName": "中指",
+          "partnerId": 11115,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_core",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -7728,6 +10109,17 @@
           "id": "black-beast-hongyuan-lord",
           "name": "黒獣 + 鴻園の君主 ホンル",
           "strength": 3
+        }
+      ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 10613
         }
       ],
       "resist": {
@@ -7835,6 +10227,17 @@
           "strength": 3
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-beast-hongyuan-lord",
+          "setName": "黒獣 + 鴻園の君主 ホンル",
+          "partnerId": 10613
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -7936,6 +10339,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -8041,6 +10445,44 @@
           "id": "fixer",
           "name": "フィクサー",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "cinq",
+          "setName": "センク協会",
+          "factionName": "センク",
+          "partnerId": 10616,
+          "memberIds": [
+            10305,
+            10311,
+            10511,
+            10616,
+            11008,
+            11106
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "cinq",
+          "setName": "センク協会",
+          "factionName": "センク",
+          "partnerId": 11106,
+          "memberIds": [
+            10305,
+            10311,
+            10511,
+            10616,
+            11008,
+            11106
+          ]
         }
       ],
       "resist": {
@@ -8149,6 +10591,27 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "liu",
+          "setName": "リウ協会",
+          "factionName": "リウ",
+          "partnerId": 10908,
+          "memberIds": [
+            10112,
+            10407,
+            10502,
+            10604,
+            10806,
+            10908,
+            11202
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -8250,6 +10713,34 @@
           "strength": 3
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-cloud",
+          "setName": "黒雲会",
+          "partnerId": 10712
+        },
+        {
+          "type": "faction_core",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "black-cloud",
+          "setName": "黒雲会",
+          "factionName": "黒雲会",
+          "memberIds": [
+            10403,
+            10602,
+            10712,
+            10811,
+            10902,
+            11208
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -8349,6 +10840,34 @@
           "id": "black-cloud",
           "name": "黒雲会",
           "strength": 3
+        }
+      ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "black-cloud",
+          "setName": "黒雲会",
+          "partnerId": 10811
+        },
+        {
+          "type": "faction_core",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "black-cloud",
+          "setName": "黒雲会",
+          "factionName": "黒雲会",
+          "memberIds": [
+            10403,
+            10602,
+            10712,
+            10811,
+            10902,
+            11208
+          ]
         }
       ],
       "resist": {
@@ -8461,6 +10980,53 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "ego",
+          "strength": 3,
+          "mutual": true,
+          "mode": "ego",
+          "setId": "ego-hongyeomsal",
+          "setName": "紅炎殺",
+          "ego": {
+            "id": 20210,
+            "name": "紅炎殺",
+            "sinnerId": 2,
+            "sinnerName": "ファウスト"
+          }
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ego-equipment",
+          "setName": "E.G.O装備",
+          "factionName": "E.G.O装備",
+          "partnerId": 11215,
+          "memberIds": [
+            10110,
+            10111,
+            10113,
+            10116,
+            10207,
+            10211,
+            10307,
+            10312,
+            10410,
+            10412,
+            10414,
+            10514,
+            10705,
+            10805,
+            10913,
+            11006,
+            11107,
+            11214,
+            11215
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -8565,6 +11131,39 @@
           "id": "ego-equipment",
           "name": "E.G.O装備",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ego-equipment",
+          "setName": "E.G.O装備",
+          "factionName": "E.G.O装備",
+          "partnerId": 11215,
+          "memberIds": [
+            10110,
+            10111,
+            10113,
+            10116,
+            10207,
+            10211,
+            10307,
+            10312,
+            10410,
+            10412,
+            10414,
+            10514,
+            10705,
+            10805,
+            10913,
+            11006,
+            11107,
+            11214,
+            11215
+          ]
         }
       ],
       "resist": {
@@ -8685,6 +11284,17 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "full-stop-office",
+          "setName": "終止符事務所",
+          "partnerId": 10611
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -8801,6 +11411,17 @@
           "id": "fixer",
           "name": "フィクサー",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "full-stop-office",
+          "setName": "終止符事務所",
+          "partnerId": 10711
         }
       ],
       "resist": {
@@ -8921,6 +11542,66 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "la-mancha-land",
+          "setName": "ラ・マンチャランド",
+          "partnerId": 11210
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "la-mancha-land",
+          "setName": "ラ・マンチャランド",
+          "partnerId": 11111
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "la-mancha-land",
+          "setName": "ラ・マンチャランド",
+          "partnerId": 10911
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "la-mancha-land",
+          "setName": "ラ・マンチャランド",
+          "factionName": "ラ・マンチャランド",
+          "partnerId": 10513,
+          "memberIds": [
+            10310,
+            10513,
+            10911,
+            11111,
+            11210
+          ]
+        },
+        {
+          "type": "ego",
+          "strength": 1,
+          "mutual": false,
+          "mode": "sharedState",
+          "setId": "la-mancha-land-mircalla",
+          "setName": "ラ・マンチャランド + 渇望-ミルカラ",
+          "ego": {
+            "id": 20307,
+            "name": "渇望-ミルカラ",
+            "sinnerId": 3,
+            "sinnerName": "ドンキホーテ"
+          }
+        }
+      ],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 0.5,
@@ -9034,6 +11715,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 1,
@@ -9139,6 +11821,40 @@
           "id": "la-mancha-land-mircalla",
           "name": "ラ・マンチャランド + 渇望-ミルカラ",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "la-mancha-land",
+          "setName": "ラ・マンチャランド",
+          "partnerId": 10310
+        },
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "la-mancha-land",
+          "setName": "ラ・マンチャランド",
+          "partnerId": 10513
+        },
+        {
+          "type": "ego",
+          "strength": 1,
+          "mutual": false,
+          "mode": "sharedState",
+          "setId": "la-mancha-land-mircalla",
+          "setName": "ラ・マンチャランド + 渇望-ミルカラ",
+          "ego": {
+            "id": 20307,
+            "name": "渇望-ミルカラ",
+            "sinnerId": 3,
+            "sinnerName": "ドンキホーテ"
+          }
         }
       ],
       "resist": {
@@ -9248,6 +11964,48 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "la-mancha-land",
+          "setName": "ラ・マンチャランド",
+          "partnerId": 10310
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "la-mancha-land",
+          "setName": "ラ・マンチャランド",
+          "factionName": "ラ・マンチャランド",
+          "partnerId": 10513,
+          "memberIds": [
+            10310,
+            10513,
+            10911,
+            11111,
+            11210
+          ]
+        },
+        {
+          "type": "ego",
+          "strength": 1,
+          "mutual": false,
+          "mode": "sharedState",
+          "setId": "la-mancha-land-mircalla",
+          "setName": "ラ・マンチャランド + 渇望-ミルカラ",
+          "ego": {
+            "id": 20307,
+            "name": "渇望-ミルカラ",
+            "sinnerId": 3,
+            "sinnerName": "ドンキホーテ"
+          }
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -9354,6 +12112,48 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "la-mancha-land",
+          "setName": "ラ・マンチャランド",
+          "partnerId": 10310
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "la-mancha-land",
+          "setName": "ラ・マンチャランド",
+          "factionName": "ラ・マンチャランド",
+          "partnerId": 10513,
+          "memberIds": [
+            10310,
+            10513,
+            10911,
+            11111,
+            11210
+          ]
+        },
+        {
+          "type": "ego",
+          "strength": 1,
+          "mutual": false,
+          "mode": "sharedState",
+          "setId": "la-mancha-land-mircalla",
+          "setName": "ラ・マンチャランド + 渇望-ミルカラ",
+          "ego": {
+            "id": 20307,
+            "name": "渇望-ミルカラ",
+            "sinnerId": 3,
+            "sinnerName": "ドンキホーテ"
+          }
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -9455,6 +12255,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 0.5,
@@ -9560,6 +12361,26 @@
           "id": "fixer",
           "name": "フィクサー",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "zwei",
+          "setName": "ツヴァイ協会",
+          "factionName": "ツヴァイ",
+          "partnerId": 10205,
+          "memberIds": [
+            10205,
+            10810,
+            10906,
+            11003,
+            11010,
+            11206
+          ]
         }
       ],
       "resist": {
@@ -9669,6 +12490,44 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "cinq",
+          "setName": "センク協会",
+          "factionName": "センク",
+          "partnerId": 10616,
+          "memberIds": [
+            10305,
+            10311,
+            10511,
+            10616,
+            11008,
+            11106
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "cinq",
+          "setName": "センク協会",
+          "factionName": "センク",
+          "partnerId": 11106,
+          "memberIds": [
+            10305,
+            10311,
+            10511,
+            10616,
+            11008,
+            11106
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -9773,6 +12632,26 @@
           "id": "fixer",
           "name": "フィクサー",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "zwei",
+          "setName": "ツヴァイ協会",
+          "factionName": "ツヴァイ",
+          "partnerId": 10205,
+          "memberIds": [
+            10205,
+            10810,
+            10906,
+            11003,
+            11010,
+            11206
+          ]
         }
       ],
       "resist": {
@@ -9888,6 +12767,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -9988,6 +12868,39 @@
           "id": "ego-equipment",
           "name": "E.G.O装備",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ego-equipment",
+          "setName": "E.G.O装備",
+          "factionName": "E.G.O装備",
+          "partnerId": 11215,
+          "memberIds": [
+            10110,
+            10111,
+            10113,
+            10116,
+            10207,
+            10211,
+            10307,
+            10312,
+            10410,
+            10412,
+            10414,
+            10514,
+            10705,
+            10805,
+            10913,
+            11006,
+            11107,
+            11214,
+            11215
+          ]
         }
       ],
       "resist": {
@@ -10094,6 +13007,53 @@
           "id": "ego-equipment",
           "name": "E.G.O装備",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "ego",
+          "strength": 3,
+          "mutual": true,
+          "mode": "ego",
+          "setId": "ego-solemn-lament",
+          "setName": "厳粛な哀悼",
+          "ego": {
+            "id": 20109,
+            "name": "厳粛な哀悼",
+            "sinnerId": 1,
+            "sinnerName": "イサン"
+          }
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ego-equipment",
+          "setName": "E.G.O装備",
+          "factionName": "E.G.O装備",
+          "partnerId": 11215,
+          "memberIds": [
+            10110,
+            10111,
+            10113,
+            10116,
+            10207,
+            10211,
+            10307,
+            10312,
+            10410,
+            10412,
+            10414,
+            10514,
+            10705,
+            10805,
+            10913,
+            11006,
+            11107,
+            11214,
+            11215
+          ]
         }
       ],
       "resist": {
@@ -10214,6 +13174,25 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_core",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "wuthering-heights",
+          "setName": "ワザリング・ハイツ",
+          "factionName": "ワザリング・ハイツ / エドガー家",
+          "memberIds": [
+            10209,
+            10408,
+            10710,
+            10809,
+            11108,
+            11209
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -10316,6 +13295,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -10418,6 +13398,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -10519,6 +13500,27 @@
           "id": "w-corp",
           "name": "W社",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_core",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "w-corp",
+          "setName": "W社",
+          "factionName": "W社",
+          "memberIds": [
+            10106,
+            10202,
+            10302,
+            10405,
+            10503,
+            10606,
+            10713,
+            11110
+          ]
         }
       ],
       "resist": {
@@ -10628,6 +13630,23 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_core",
+          "strength": 2,
+          "mutual": false,
+          "mode": "sharedState",
+          "setId": "dieci",
+          "setName": "ディエーチ協会",
+          "factionName": "ディエーチ",
+          "memberIds": [
+            10108,
+            10510,
+            10608,
+            10907
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 1,
@@ -10727,6 +13746,17 @@
           "id": "t-corp",
           "name": "T社",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": false,
+          "mode": "sharedState",
+          "setId": "t-corp",
+          "setName": "T社",
+          "partnerId": 11113
         }
       ],
       "resist": {
@@ -10831,6 +13861,17 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 2,
+          "mutual": false,
+          "mode": "sharedState",
+          "setId": "t-corp",
+          "setName": "T社",
+          "partnerId": 11113
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -10927,6 +13968,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -11023,6 +14065,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -11126,6 +14169,76 @@
           "id": "ring-finger",
           "name": "薬指",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ring-finger",
+          "setName": "薬指",
+          "factionName": "薬指",
+          "partnerId": 10614,
+          "memberIds": [
+            10109,
+            10215,
+            10515,
+            10614,
+            10915,
+            11109
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ring-finger",
+          "setName": "薬指",
+          "factionName": "薬指 スチューデント",
+          "partnerId": 10915,
+          "memberIds": [
+            10109,
+            10515,
+            11109
+          ]
+        },
+        {
+          "type": "faction_core",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "ring-finger",
+          "setName": "薬指",
+          "factionName": "薬指",
+          "memberIds": [
+            10109,
+            10215,
+            10515,
+            10614,
+            10915,
+            11109
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "ring-finger",
+          "setName": "薬指",
+          "factionName": "薬指",
+          "partnerId": 10215,
+          "memberIds": [
+            10109,
+            10215,
+            10515,
+            10614,
+            10915,
+            11109
+          ]
         }
       ],
       "resist": {
@@ -11233,6 +14346,77 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ring-finger",
+          "setName": "薬指",
+          "factionName": "薬指",
+          "partnerId": 10614,
+          "memberIds": [
+            10109,
+            10215,
+            10515,
+            10614,
+            10915,
+            11109
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ring-finger",
+          "setName": "薬指",
+          "factionName": "薬指 スチューデント",
+          "partnerId": 10915,
+          "memberIds": [
+            10109,
+            10515,
+            11109
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "ring-finger",
+          "setName": "薬指",
+          "factionName": "薬指",
+          "partnerId": 10215,
+          "memberIds": [
+            10109,
+            10215,
+            10515,
+            10614,
+            10915,
+            11109
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "ring-finger",
+          "setName": "薬指",
+          "factionName": "薬指",
+          "partnerId": 11109,
+          "memberIds": [
+            10109,
+            10215,
+            10515,
+            10614,
+            10915,
+            11109
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -11338,6 +14522,26 @@
           "id": "fixer",
           "name": "フィクサー",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "dawn-office",
+          "setName": "夜明事務所",
+          "partnerId": 10216
+        },
+        {
+          "type": "partner",
+          "strength": 3,
+          "mutual": true,
+          "mode": "personality",
+          "setId": "dawn-office",
+          "setName": "夜明事務所",
+          "partnerId": 11216
         }
       ],
       "resist": {
@@ -11448,6 +14652,26 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "wuthering-heights",
+          "setName": "ワザリング・ハイツ",
+          "factionName": "ワザリング・ハイツ / エドガー家",
+          "partnerId": 10710,
+          "memberIds": [
+            10209,
+            10408,
+            10710,
+            10809,
+            11108,
+            11209
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -11554,6 +14778,26 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "wuthering-heights",
+          "setName": "ワザリング・ハイツ",
+          "factionName": "ワザリング・ハイツ / エドガー家",
+          "partnerId": 10710,
+          "memberIds": [
+            10209,
+            10408,
+            10710,
+            10809,
+            11108,
+            11209
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -11653,6 +14897,26 @@
           "id": "wuthering-heights",
           "name": "ワザリング・ハイツ",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "wuthering-heights",
+          "setName": "ワザリング・ハイツ",
+          "factionName": "ワザリング・ハイツ / エドガー家",
+          "partnerId": 10710,
+          "memberIds": [
+            10209,
+            10408,
+            10710,
+            10809,
+            11108,
+            11209
+          ]
         }
       ],
       "resist": {
@@ -11762,6 +15026,26 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "wuthering-heights",
+          "setName": "ワザリング・ハイツ",
+          "factionName": "ワザリング・ハイツ / エドガー家",
+          "partnerId": 10710,
+          "memberIds": [
+            10209,
+            10408,
+            10710,
+            10809,
+            11108,
+            11209
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -11868,6 +15152,26 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "wuthering-heights",
+          "setName": "ワザリング・ハイツ",
+          "factionName": "ワザリング・ハイツ / エドガー家",
+          "partnerId": 10710,
+          "memberIds": [
+            10209,
+            10408,
+            10710,
+            10809,
+            11108,
+            11209
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -11964,6 +15268,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -12066,6 +15371,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -12171,6 +15477,26 @@
           "id": "fixer",
           "name": "フィクサー",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_core",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "liu",
+          "setName": "リウ協会",
+          "factionName": "リウ",
+          "memberIds": [
+            10112,
+            10407,
+            10502,
+            10604,
+            10806,
+            10908,
+            11202
+          ]
         }
       ],
       "resist": {
@@ -12280,6 +15606,27 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "liu",
+          "setName": "リウ協会",
+          "factionName": "リウ",
+          "partnerId": 10908,
+          "memberIds": [
+            10112,
+            10407,
+            10502,
+            10604,
+            10806,
+            10908,
+            11202
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -12380,6 +15727,44 @@
           "id": "black-cloud",
           "name": "黒雲会",
           "strength": 3
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "black-cloud",
+          "setName": "黒雲会",
+          "factionName": "黒雲会",
+          "partnerId": 10811,
+          "memberIds": [
+            10403,
+            10602,
+            10712,
+            10811,
+            10902,
+            11208
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "black-cloud",
+          "setName": "黒雲会",
+          "factionName": "黒雲会",
+          "partnerId": 10712,
+          "memberIds": [
+            10403,
+            10602,
+            10712,
+            10811,
+            10902,
+            11208
+          ]
         }
       ],
       "resist": {
@@ -12500,6 +15885,78 @@
           "strength": 3
         }
       ],
+      "combos": [
+        {
+          "type": "ego",
+          "strength": 3,
+          "mutual": true,
+          "mode": "ego",
+          "setId": "blade-lineage-chakyeong-hwido",
+          "setName": "剣契 + 着影揮刀",
+          "ego": {
+            "id": 20509,
+            "name": "着影揮刀",
+            "sinnerId": 5,
+            "sinnerName": "ムルソー"
+          }
+        },
+        {
+          "type": "faction_core",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "partnerId": 10815,
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "partnerId": 10308,
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -12605,6 +16062,78 @@
           "id": "blade-lineage-chakyeong-hwido",
           "name": "剣契 + 着影揮刀",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "partnerId": 10508,
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "partnerId": 10815,
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
+        },
+        {
+          "type": "ego",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "blade-lineage-chakyeong-hwido",
+          "setName": "剣契 + 着影揮刀",
+          "ego": {
+            "id": 20509,
+            "name": "着影揮刀",
+            "sinnerId": 5,
+            "sinnerName": "ムルソー"
+          }
+        },
+        {
+          "type": "faction_core",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
         }
       ],
       "resist": {
@@ -12715,6 +16244,79 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "partnerId": 10508,
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "partnerId": 10815,
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
+        },
+        {
+          "type": "ego",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "blade-lineage-chakyeong-hwido",
+          "setName": "剣契 + 着影揮刀",
+          "ego": {
+            "id": 20509,
+            "name": "着影揮刀",
+            "sinnerId": 5,
+            "sinnerName": "ムルソー"
+          }
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "partnerId": 10308,
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -12816,6 +16418,37 @@
           "id": "pequod",
           "name": "ピークォド号",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "pequod",
+          "setName": "ピークォド号",
+          "factionName": "ピークォド号",
+          "partnerId": 10707,
+          "memberIds": [
+            10107,
+            10707,
+            10808
+          ]
+        },
+        {
+          "type": "faction_core",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "pequod",
+          "setName": "ピークォド号",
+          "factionName": "ピークォド号",
+          "memberIds": [
+            10107,
+            10707,
+            10808
+          ]
         }
       ],
       "resist": {
@@ -12925,6 +16558,33 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "sharedState",
+          "setId": "dieci",
+          "setName": "ディエーチ協会",
+          "factionName": "ディエーチ",
+          "partnerId": 10510,
+          "memberIds": [
+            10108,
+            10510,
+            10608,
+            10907
+          ]
+        },
+        {
+          "type": "partner",
+          "strength": 1,
+          "mutual": false,
+          "mode": "sharedState",
+          "setId": "dieci",
+          "setName": "ディエーチ協会",
+          "partnerId": 10108
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -13030,6 +16690,33 @@
           "id": "fixer",
           "name": "フィクサー",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "sharedState",
+          "setId": "dieci",
+          "setName": "ディエーチ協会",
+          "factionName": "ディエーチ",
+          "partnerId": 10510,
+          "memberIds": [
+            10108,
+            10510,
+            10608,
+            10907
+          ]
+        },
+        {
+          "type": "partner",
+          "strength": 1,
+          "mutual": false,
+          "mode": "sharedState",
+          "setId": "dieci",
+          "setName": "ディエーチ協会",
+          "partnerId": 10608
         }
       ],
       "resist": {
@@ -13139,6 +16826,53 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "ego",
+          "strength": 3,
+          "mutual": true,
+          "mode": "ego",
+          "setId": "ego-matan",
+          "setName": "魔弾",
+          "ego": {
+            "id": 21108,
+            "name": "魔弾",
+            "sinnerId": 11,
+            "sinnerName": "ウーティス"
+          }
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ego-equipment",
+          "setName": "E.G.O装備",
+          "factionName": "E.G.O装備",
+          "partnerId": 11215,
+          "memberIds": [
+            10110,
+            10111,
+            10113,
+            10116,
+            10207,
+            10211,
+            10307,
+            10312,
+            10410,
+            10412,
+            10414,
+            10514,
+            10705,
+            10805,
+            10913,
+            11006,
+            11107,
+            11214,
+            11215
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -13239,6 +16973,39 @@
           "id": "ego-equipment",
           "name": "E.G.O装備",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ego-equipment",
+          "setName": "E.G.O装備",
+          "factionName": "E.G.O装備",
+          "partnerId": 11215,
+          "memberIds": [
+            10110,
+            10111,
+            10113,
+            10116,
+            10207,
+            10211,
+            10307,
+            10312,
+            10410,
+            10412,
+            10414,
+            10514,
+            10705,
+            10805,
+            10913,
+            11006,
+            11107,
+            11214,
+            11215
+          ]
         }
       ],
       "resist": {
@@ -13347,6 +17114,43 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "cinq",
+          "setName": "センク協会",
+          "factionName": "センク",
+          "partnerId": 10616,
+          "memberIds": [
+            10305,
+            10311,
+            10511,
+            10616,
+            11008,
+            11106
+          ]
+        },
+        {
+          "type": "faction_core",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "cinq",
+          "setName": "センク協会",
+          "factionName": "センク",
+          "memberIds": [
+            10305,
+            10311,
+            10511,
+            10616,
+            11008,
+            11106
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 0.5,
@@ -13453,6 +17257,44 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "cinq",
+          "setName": "センク協会",
+          "factionName": "センク",
+          "partnerId": 10616,
+          "memberIds": [
+            10305,
+            10311,
+            10511,
+            10616,
+            11008,
+            11106
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "cinq",
+          "setName": "センク協会",
+          "factionName": "センク",
+          "partnerId": 11106,
+          "memberIds": [
+            10305,
+            10311,
+            10511,
+            10616,
+            11008,
+            11106
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 0.5,
@@ -13555,6 +17397,37 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_core",
+          "strength": 1,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "pequod",
+          "setName": "ピークォド号",
+          "factionName": "ピークォド号",
+          "memberIds": [
+            10107,
+            10707,
+            10808
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "pequod",
+          "setName": "ピークォド号",
+          "factionName": "ピークォド号",
+          "partnerId": 10808,
+          "memberIds": [
+            10107,
+            10707,
+            10808
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 0.5,
@@ -13655,6 +17528,38 @@
           "id": "pequod",
           "name": "ピークォド号",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "pequod",
+          "setName": "ピークォド号",
+          "factionName": "ピークォド号",
+          "partnerId": 10707,
+          "memberIds": [
+            10107,
+            10707,
+            10808
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "pequod",
+          "setName": "ピークォド号",
+          "factionName": "ピークォド号",
+          "partnerId": 10808,
+          "memberIds": [
+            10107,
+            10707,
+            10808
+          ]
         }
       ],
       "resist": {
@@ -13761,6 +17666,97 @@
           "id": "middle-finger-spider-house",
           "name": "中指・蜘蛛の巣",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "partnerId": 10715,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_core",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "partnerId": 10814,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger-spider-house",
+          "setName": "中指・蜘蛛の巣",
+          "factionName": "中指",
+          "partnerId": 11115,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "partnerId": 11012,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
         }
       ],
       "resist": {
@@ -13881,6 +17877,98 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "partnerId": 10715,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "partnerId": 10507,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "partnerId": 10814,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "middle-finger-spider-house",
+          "setName": "中指・蜘蛛の巣",
+          "factionName": "中指",
+          "partnerId": 11115,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "middle-finger",
+          "setName": "中指",
+          "factionName": "中指",
+          "partnerId": 11012,
+          "memberIds": [
+            10306,
+            10507,
+            10715,
+            10814,
+            11012,
+            11115
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 1,
@@ -13977,6 +18065,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -14079,6 +18168,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -14182,6 +18272,28 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "w-corp",
+          "setName": "W社",
+          "factionName": "W社",
+          "partnerId": 11110,
+          "memberIds": [
+            10106,
+            10202,
+            10302,
+            10405,
+            10503,
+            10606,
+            10713,
+            11110
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -14283,6 +18395,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -14382,6 +18495,39 @@
           "id": "ego-equipment",
           "name": "E.G.O装備",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ego-equipment",
+          "setName": "E.G.O装備",
+          "factionName": "E.G.O装備",
+          "partnerId": 11215,
+          "memberIds": [
+            10110,
+            10111,
+            10113,
+            10116,
+            10207,
+            10211,
+            10307,
+            10312,
+            10410,
+            10412,
+            10414,
+            10514,
+            10705,
+            10805,
+            10913,
+            11006,
+            11107,
+            11214,
+            11215
+          ]
         }
       ],
       "resist": {
@@ -14486,6 +18632,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -14592,6 +18739,24 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "sharedState",
+          "setId": "dieci",
+          "setName": "ディエーチ協会",
+          "factionName": "ディエーチ",
+          "partnerId": 10510,
+          "memberIds": [
+            10108,
+            10510,
+            10608,
+            10907
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -14694,6 +18859,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -14799,6 +18965,41 @@
           "id": "fixer",
           "name": "フィクサー",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_core",
+          "strength": 1,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "seven",
+          "setName": "セブン協会",
+          "factionName": "セブン",
+          "memberIds": [
+            10102,
+            10206,
+            10402,
+            10706,
+            11104
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "seven",
+          "setName": "セブン協会",
+          "factionName": "セブン",
+          "partnerId": 10206,
+          "memberIds": [
+            10102,
+            10206,
+            10402,
+            10706,
+            11104
+          ]
         }
       ],
       "resist": {
@@ -14907,6 +19108,41 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "seven",
+          "setName": "セブン協会",
+          "factionName": "セブン",
+          "partnerId": 10706,
+          "memberIds": [
+            10102,
+            10206,
+            10402,
+            10706,
+            11104
+          ]
+        },
+        {
+          "type": "faction_core",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "seven",
+          "setName": "セブン協会",
+          "factionName": "セブン",
+          "memberIds": [
+            10102,
+            10206,
+            10402,
+            10706,
+            11104
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -15010,6 +19246,28 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "w-corp",
+          "setName": "W社",
+          "factionName": "W社",
+          "partnerId": 11110,
+          "memberIds": [
+            10106,
+            10202,
+            10302,
+            10405,
+            10503,
+            10606,
+            10713,
+            11110
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -15109,6 +19367,28 @@
           "id": "w-corp",
           "name": "W社",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "w-corp",
+          "setName": "W社",
+          "factionName": "W社",
+          "partnerId": 11110,
+          "memberIds": [
+            10106,
+            10202,
+            10302,
+            10405,
+            10503,
+            10606,
+            10713,
+            11110
+          ]
         }
       ],
       "resist": {
@@ -15213,6 +19493,26 @@
           "id": "fixer",
           "name": "フィクサー",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "zwei",
+          "setName": "ツヴァイ協会",
+          "factionName": "ツヴァイ",
+          "partnerId": 10205,
+          "memberIds": [
+            10205,
+            10810,
+            10906,
+            11003,
+            11010,
+            11206
+          ]
         }
       ],
       "resist": {
@@ -15320,6 +19620,25 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_core",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "zwei",
+          "setName": "ツヴァイ協会",
+          "factionName": "ツヴァイ",
+          "memberIds": [
+            10205,
+            10810,
+            10906,
+            11003,
+            11010,
+            11206
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 1,
@@ -15422,6 +19741,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 0.5,
@@ -15524,6 +19844,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 0.5,
@@ -15626,6 +19947,44 @@
           "id": "fixer",
           "name": "フィクサー",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "cinq",
+          "setName": "センク協会",
+          "factionName": "センク",
+          "partnerId": 10616,
+          "memberIds": [
+            10305,
+            10311,
+            10511,
+            10616,
+            11008,
+            11106
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "cinq",
+          "setName": "センク協会",
+          "factionName": "センク",
+          "partnerId": 11106,
+          "memberIds": [
+            10305,
+            10311,
+            10511,
+            10616,
+            11008,
+            11106
+          ]
         }
       ],
       "resist": {
@@ -15734,6 +20093,26 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "zwei",
+          "setName": "ツヴァイ協会",
+          "factionName": "ツヴァイ",
+          "partnerId": 10205,
+          "memberIds": [
+            10205,
+            10810,
+            10906,
+            11003,
+            11010,
+            11206
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 1,
@@ -15831,6 +20210,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -15937,6 +20317,27 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "liu",
+          "setName": "リウ協会",
+          "factionName": "リウ",
+          "partnerId": 10908,
+          "memberIds": [
+            10112,
+            10407,
+            10502,
+            10604,
+            10806,
+            10908,
+            11202
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -16039,6 +20440,39 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ego-equipment",
+          "setName": "E.G.O装備",
+          "factionName": "E.G.O装備",
+          "partnerId": 11215,
+          "memberIds": [
+            10110,
+            10111,
+            10113,
+            10116,
+            10207,
+            10211,
+            10307,
+            10312,
+            10410,
+            10412,
+            10414,
+            10514,
+            10705,
+            10805,
+            10913,
+            11006,
+            11107,
+            11214,
+            11215
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -16135,6 +20569,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 0.5,
@@ -16237,6 +20672,39 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ego-equipment",
+          "setName": "E.G.O装備",
+          "factionName": "E.G.O装備",
+          "partnerId": 11215,
+          "memberIds": [
+            10110,
+            10111,
+            10113,
+            10116,
+            10207,
+            10211,
+            10307,
+            10312,
+            10410,
+            10412,
+            10414,
+            10514,
+            10705,
+            10805,
+            10913,
+            11006,
+            11107,
+            11214,
+            11215
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -16334,6 +20802,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -16438,6 +20907,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -16539,6 +21009,39 @@
           "id": "ego-equipment",
           "name": "E.G.O装備",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "ego-equipment",
+          "setName": "E.G.O装備",
+          "factionName": "E.G.O装備",
+          "partnerId": 11215,
+          "memberIds": [
+            10110,
+            10111,
+            10113,
+            10116,
+            10207,
+            10211,
+            10307,
+            10312,
+            10410,
+            10412,
+            10414,
+            10514,
+            10705,
+            10805,
+            10913,
+            11006,
+            11107,
+            11214,
+            11215
+          ]
         }
       ],
       "resist": {
@@ -16644,6 +21147,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -16746,6 +21250,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -16850,6 +21355,44 @@
           "id": "n-corp-fanatic",
           "name": "N社の狂信者",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "n-corp-fanatic",
+          "setName": "N社の狂信者",
+          "factionName": "N社の狂信者",
+          "partnerId": 10204,
+          "memberIds": [
+            10204,
+            10304,
+            10504,
+            10704,
+            10904,
+            11005
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "n-corp-fanatic",
+          "setName": "N社の狂信者",
+          "factionName": "N社の狂信者",
+          "partnerId": 10504,
+          "memberIds": [
+            10204,
+            10304,
+            10504,
+            10704,
+            10904,
+            11005
+          ]
         }
       ],
       "resist": {
@@ -16959,6 +21502,44 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "n-corp-fanatic",
+          "setName": "N社の狂信者",
+          "factionName": "N社の狂信者",
+          "partnerId": 10204,
+          "memberIds": [
+            10204,
+            10304,
+            10504,
+            10704,
+            10904,
+            11005
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "n-corp-fanatic",
+          "setName": "N社の狂信者",
+          "factionName": "N社の狂信者",
+          "partnerId": 10504,
+          "memberIds": [
+            10204,
+            10304,
+            10504,
+            10704,
+            10904,
+            11005
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -17061,6 +21642,17 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 1,
+          "mutual": false,
+          "mode": "personality",
+          "setId": "backstreet-cook",
+          "setName": "りょ・ミ・パ",
+          "partnerId": 10404
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -17161,6 +21753,17 @@
           "id": "backstreet-cook",
           "name": "りょ・ミ・パ",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "partner",
+          "strength": 1,
+          "mutual": false,
+          "mode": "personality",
+          "setId": "backstreet-cook",
+          "setName": "りょ・ミ・パ",
+          "partnerId": 11204
         }
       ],
       "resist": {
@@ -17270,6 +21873,42 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "seven",
+          "setName": "セブン協会",
+          "factionName": "セブン",
+          "partnerId": 10706,
+          "memberIds": [
+            10102,
+            10206,
+            10402,
+            10706,
+            11104
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "seven",
+          "setName": "セブン協会",
+          "factionName": "セブン",
+          "partnerId": 10206,
+          "memberIds": [
+            10102,
+            10206,
+            10402,
+            10706,
+            11104
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 1,
@@ -17374,6 +22013,27 @@
           "id": "fixer",
           "name": "フィクサー",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "liu",
+          "setName": "リウ協会",
+          "factionName": "リウ",
+          "partnerId": 10908,
+          "memberIds": [
+            10112,
+            10407,
+            10502,
+            10604,
+            10806,
+            10908,
+            11202
+          ]
         }
       ],
       "resist": {
@@ -17482,6 +22142,44 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "n-corp-fanatic",
+          "setName": "N社の狂信者",
+          "factionName": "N社の狂信者",
+          "partnerId": 10204,
+          "memberIds": [
+            10204,
+            10304,
+            10504,
+            10704,
+            10904,
+            11005
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "n-corp-fanatic",
+          "setName": "N社の狂信者",
+          "factionName": "N社の狂信者",
+          "partnerId": 10504,
+          "memberIds": [
+            10204,
+            10304,
+            10504,
+            10704,
+            10904,
+            11005
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -17586,6 +22284,43 @@
           "id": "n-corp-fanatic",
           "name": "N社の狂信者",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_core",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "n-corp-fanatic",
+          "setName": "N社の狂信者",
+          "factionName": "N社の狂信者",
+          "memberIds": [
+            10204,
+            10304,
+            10504,
+            10704,
+            10904,
+            11005
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "n-corp-fanatic",
+          "setName": "N社の狂信者",
+          "factionName": "N社の狂信者",
+          "partnerId": 10504,
+          "memberIds": [
+            10204,
+            10304,
+            10504,
+            10704,
+            10904,
+            11005
+          ]
         }
       ],
       "resist": {
@@ -17694,6 +22429,44 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "n-corp-fanatic",
+          "setName": "N社の狂信者",
+          "factionName": "N社の狂信者",
+          "partnerId": 10204,
+          "memberIds": [
+            10204,
+            10304,
+            10504,
+            10704,
+            10904,
+            11005
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "n-corp-fanatic",
+          "setName": "N社の狂信者",
+          "factionName": "N社の狂信者",
+          "partnerId": 10504,
+          "memberIds": [
+            10204,
+            10304,
+            10504,
+            10704,
+            10904,
+            11005
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -17800,6 +22573,43 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_core",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "n-corp-fanatic",
+          "setName": "N社の狂信者",
+          "factionName": "N社の狂信者",
+          "memberIds": [
+            10204,
+            10304,
+            10504,
+            10704,
+            10904,
+            11005
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "n-corp-fanatic",
+          "setName": "N社の狂信者",
+          "factionName": "N社の狂信者",
+          "partnerId": 10204,
+          "memberIds": [
+            10204,
+            10304,
+            10504,
+            10704,
+            10904,
+            11005
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -17896,6 +22706,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -18002,6 +22813,27 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "liu",
+          "setName": "リウ協会",
+          "factionName": "リウ",
+          "partnerId": 10908,
+          "memberIds": [
+            10112,
+            10407,
+            10502,
+            10604,
+            10806,
+            10908,
+            11202
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -18102,6 +22934,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -18198,6 +23031,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -18305,6 +23139,79 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "partnerId": 10508,
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "partnerId": 10815,
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
+        },
+        {
+          "type": "ego",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "blade-lineage-chakyeong-hwido",
+          "setName": "剣契 + 着影揮刀",
+          "ego": {
+            "id": 20509,
+            "name": "着影揮刀",
+            "sinnerId": 5,
+            "sinnerName": "ムルソー"
+          }
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "partnerId": 10308,
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -18405,6 +23312,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -18501,6 +23409,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 1,
@@ -18605,6 +23514,26 @@
           "id": "fixer",
           "name": "フィクサー",
           "strength": 1
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "zwei",
+          "setName": "ツヴァイ協会",
+          "factionName": "ツヴァイ",
+          "partnerId": 10205,
+          "memberIds": [
+            10205,
+            10810,
+            10906,
+            11003,
+            11010,
+            11206
+          ]
         }
       ],
       "resist": {
@@ -18715,6 +23644,79 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "partnerId": 10508,
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "partnerId": 10815,
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
+        },
+        {
+          "type": "ego",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "blade-lineage-chakyeong-hwido",
+          "setName": "剣契 + 着影揮刀",
+          "ego": {
+            "id": 20509,
+            "name": "着影揮刀",
+            "sinnerId": 5,
+            "sinnerName": "ムルソー"
+          }
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "partnerId": 10308,
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -18814,6 +23816,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -18911,6 +23914,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -19025,6 +24029,44 @@
           "strength": 3
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "black-cloud",
+          "setName": "黒雲会",
+          "factionName": "黒雲会",
+          "partnerId": 10811,
+          "memberIds": [
+            10403,
+            10602,
+            10712,
+            10811,
+            10902,
+            11208
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "black-cloud",
+          "setName": "黒雲会",
+          "factionName": "黒雲会",
+          "partnerId": 10712,
+          "memberIds": [
+            10403,
+            10602,
+            10712,
+            10811,
+            10902,
+            11208
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -19124,6 +24166,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -19224,6 +24267,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -19326,6 +24370,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -19422,6 +24467,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 1,
@@ -19521,6 +24567,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 1,
@@ -19618,6 +24665,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -19720,6 +24768,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -19819,6 +24868,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 1,
@@ -19915,6 +24965,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -20014,6 +25065,44 @@
           "id": "black-cloud",
           "name": "黒雲会",
           "strength": 3
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "black-cloud",
+          "setName": "黒雲会",
+          "factionName": "黒雲会",
+          "partnerId": 10811,
+          "memberIds": [
+            10403,
+            10602,
+            10712,
+            10811,
+            10902,
+            11208
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "black-cloud",
+          "setName": "黒雲会",
+          "factionName": "黒雲会",
+          "partnerId": 10712,
+          "memberIds": [
+            10403,
+            10602,
+            10712,
+            10811,
+            10902,
+            11208
+          ]
         }
       ],
       "resist": {
@@ -20117,6 +25206,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 1,
@@ -20217,6 +25307,28 @@
           "id": "w-corp",
           "name": "W社",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "w-corp",
+          "setName": "W社",
+          "factionName": "W社",
+          "partnerId": 11110,
+          "memberIds": [
+            10106,
+            10202,
+            10302,
+            10405,
+            10503,
+            10606,
+            10713,
+            11110
+          ]
         }
       ],
       "resist": {
@@ -20326,6 +25438,27 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "liu",
+          "setName": "リウ協会",
+          "factionName": "リウ",
+          "partnerId": 10908,
+          "memberIds": [
+            10112,
+            10407,
+            10502,
+            10604,
+            10806,
+            10908,
+            11202
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -20425,6 +25558,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 2,
@@ -20524,6 +25658,44 @@
           "id": "black-cloud",
           "name": "黒雲会",
           "strength": 3
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "black-cloud",
+          "setName": "黒雲会",
+          "factionName": "黒雲会",
+          "partnerId": 10811,
+          "memberIds": [
+            10403,
+            10602,
+            10712,
+            10811,
+            10902,
+            11208
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "black-cloud",
+          "setName": "黒雲会",
+          "factionName": "黒雲会",
+          "partnerId": 10712,
+          "memberIds": [
+            10403,
+            10602,
+            10712,
+            10811,
+            10902,
+            11208
+          ]
         }
       ],
       "resist": {
@@ -20633,6 +25805,42 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "seven",
+          "setName": "セブン協会",
+          "factionName": "セブン",
+          "partnerId": 10706,
+          "memberIds": [
+            10102,
+            10206,
+            10402,
+            10706,
+            11104
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "seven",
+          "setName": "セブン協会",
+          "factionName": "セブン",
+          "partnerId": 10206,
+          "memberIds": [
+            10102,
+            10206,
+            10402,
+            10706,
+            11104
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -20732,6 +25940,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -20833,6 +26042,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 2,
@@ -20936,6 +26146,28 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "w-corp",
+          "setName": "W社",
+          "factionName": "W社",
+          "partnerId": 11110,
+          "memberIds": [
+            10106,
+            10202,
+            10302,
+            10405,
+            10503,
+            10606,
+            10713,
+            11110
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -21035,6 +26267,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -21138,6 +26371,7 @@
           "strength": 1
         }
       ],
+      "combos": [],
       "resist": {
         "SLASH": 0.5,
         "PENETRATE": 1,
@@ -21239,6 +26473,28 @@
           "strength": 2
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "w-corp",
+          "setName": "W社",
+          "factionName": "W社",
+          "partnerId": 11110,
+          "memberIds": [
+            10106,
+            10202,
+            10302,
+            10405,
+            10503,
+            10606,
+            10713,
+            11110
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -21337,6 +26593,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 0.5,
@@ -21441,6 +26698,79 @@
           "id": "blade-lineage-chakyeong-hwido",
           "name": "剣契 + 着影揮刀",
           "strength": 2
+        }
+      ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 3,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "partnerId": 10508,
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "partnerId": 10815,
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
+        },
+        {
+          "type": "ego",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "blade-lineage-chakyeong-hwido",
+          "setName": "剣契 + 着影揮刀",
+          "ego": {
+            "id": 20509,
+            "name": "着影揮刀",
+            "sinnerId": 5,
+            "sinnerName": "ムルソー"
+          }
+        },
+        {
+          "type": "faction_member",
+          "strength": 2,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "blade-lineage",
+          "setName": "剣契",
+          "factionName": "剣契",
+          "partnerId": 10308,
+          "memberIds": [
+            10103,
+            10208,
+            10308,
+            10508,
+            10815,
+            11002,
+            11102
+          ]
         }
       ],
       "resist": {
@@ -21550,6 +26880,42 @@
           "strength": 1
         }
       ],
+      "combos": [
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": true,
+          "mode": "affiliation",
+          "setId": "seven",
+          "setName": "セブン協会",
+          "factionName": "セブン",
+          "partnerId": 10706,
+          "memberIds": [
+            10102,
+            10206,
+            10402,
+            10706,
+            11104
+          ]
+        },
+        {
+          "type": "faction_member",
+          "strength": 1,
+          "mutual": false,
+          "mode": "affiliation",
+          "setId": "seven",
+          "setName": "セブン協会",
+          "factionName": "セブン",
+          "partnerId": 10206,
+          "memberIds": [
+            10102,
+            10206,
+            10402,
+            10706,
+            11104
+          ]
+        }
+      ],
       "resist": {
         "SLASH": 1,
         "PENETRATE": 0.5,
@@ -21650,6 +27016,7 @@
         }
       ],
       "synergies": [],
+      "combos": [],
       "resist": {
         "SLASH": 2,
         "PENETRATE": 0.5,
