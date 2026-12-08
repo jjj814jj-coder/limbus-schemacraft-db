@@ -1000,6 +1000,7 @@ html, body {
 @media (max-width: 767px) {
   .app-shell {
     padding: 8px 10px 64px;
+    overflow-x: hidden;
   }
 
   /* 1. Unstick topbar on mobile so cards have 100% viewport while scrolling */
@@ -1011,10 +1012,12 @@ html, body {
     margin-bottom: 12px;
   }
 
-  /* 2. Compact header, controls, and filter chips */
+  /* 2. Clean stacked mobile header: Brand -> Full-width Search -> 3 equal controls */
   .brand-row {
+    flex-direction: column;
+    align-items: stretch;
     gap: 8px;
-    margin-bottom: 8px;
+    margin-bottom: 10px;
   }
 
   .brand {
@@ -1024,6 +1027,7 @@ html, body {
   .brand-badge {
     font-size: 10px;
     padding: 2px 6px;
+    flex-shrink: 0;
   }
 
   .brand h1 {
@@ -1031,29 +1035,35 @@ html, body {
   }
 
   .topbar-actions {
-    gap: 6px;
-    min-width: 0;
+    flex: none;
     width: 100%;
-    justify-content: flex-start;
+    min-width: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
   }
 
   .search-wrap {
-    flex: 1 1 100%;
+    grid-column: 1 / -1;
+    width: 100%;
     max-width: none;
     min-width: 0;
   }
 
   #searchInput {
-    height: 34px;
-    font-size: 13px;
+    height: 36px;
+    font-size: 13.5px;
   }
 
   .ctrl-select,
   .ctrl-btn {
-    height: 32px;
-    padding: 0 9px;
+    height: 34px;
+    padding: 0 6px;
     font-size: 12px;
-    flex: 1 1 auto;
+    width: 100%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .filter-panel {
