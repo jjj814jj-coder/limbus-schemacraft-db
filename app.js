@@ -29,7 +29,6 @@
   const ATK_META = new Map(DB.meta.atkTypes.map(a => [a.id, a]));
   const SIN_META = DB.meta.sins;
   const ID_MAP = new Map(DB.identities.map(i => [i.id, i]));
-  const SYN_MAP = new Map(DB.synergies.map(s => [s.id, s]));
 
   // --- Filter State ---
   const state = {
@@ -293,7 +292,7 @@
         `cost ${item.cost}`,
         `コスト${item.cost}`,
         ...item.associations.map(a => a.name),
-        ...item.synergies.map(s => s.name),
+        ...(item.combos || []).map(c => `${c.setName} ${c.factionName || ''} ${c.ego?.name || ''}`),
         ...item.keywords.map(k => (KW_META.get(k)?.jp || '') + ' ' + (KW_META.get(k)?.zh || '')),
       ].join(' ').toLowerCase();
       if (!hay.includes(q)) return false;
@@ -681,6 +680,17 @@
 
   function closeModal() {
     elModal.classList.add('hidden');
+  }
+
+  // Mobile-only floating back-to-filter button visibility
+  const elBackTop = document.getElementById('mobileBackTopBtn');
+  if (elBackTop) {
+    window.addEventListener('scroll', () => {
+      elBackTop.classList.toggle('visible', window.scrollY > 280);
+    }, { passive: true });
+    elBackTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
   }
 
   initFilters();

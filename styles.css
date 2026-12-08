@@ -992,10 +992,219 @@ html, body {
   display: none !important;
 }
 
-@media (max-width: 720px) {
-  .app-shell { padding: 10px 12px 40px; }
-  .filter-divider { display: none; }
-  .cards-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
-  .modal-hero { flex-direction: column; }
-  .modal-portrait { width: 130px; }
+/* Mobile-only Back-to-Filter Floating Pill (hidden on desktop >= 768px) */
+.mobile-back-top {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .app-shell {
+    padding: 8px 10px 64px;
+  }
+
+  /* 1. Unstick topbar on mobile so cards have 100% viewport while scrolling */
+  .topbar {
+    position: static;
+    background: transparent;
+    backdrop-filter: none;
+    padding: 4px 0 8px;
+    margin-bottom: 12px;
+  }
+
+  /* 2. Compact header, controls, and filter chips */
+  .brand-row {
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+
+  .brand {
+    gap: 7px;
+  }
+
+  .brand-badge {
+    font-size: 10px;
+    padding: 2px 6px;
+  }
+
+  .brand h1 {
+    font-size: 14.5px;
+  }
+
+  .topbar-actions {
+    gap: 6px;
+    min-width: 0;
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .search-wrap {
+    flex: 1 1 100%;
+    max-width: none;
+    min-width: 0;
+  }
+
+  #searchInput {
+    height: 34px;
+    font-size: 13px;
+  }
+
+  .ctrl-select,
+  .ctrl-btn {
+    height: 32px;
+    padding: 0 9px;
+    font-size: 12px;
+    flex: 1 1 auto;
+  }
+
+  .filter-panel {
+    padding: 8px 10px;
+    gap: 7px;
+  }
+
+  .filter-row {
+    gap: 8px;
+  }
+
+  .filter-group {
+    gap: 5px;
+    width: 100%;
+  }
+
+  .filter-divider {
+    display: none;
+  }
+
+  .filter-label {
+    font-size: 11px;
+  }
+
+  .chip-list {
+    gap: 5px;
+  }
+
+  .filter-chip {
+    height: 28px;
+    padding: 0 8px;
+    gap: 4px;
+    font-size: 12px;
+  }
+
+  .filter-chip svg {
+    width: 13px;
+    height: 13px;
+  }
+
+  .cost-chip {
+    min-width: 30px;
+    padding: 0 7px;
+  }
+
+  .sinner-chip {
+    height: 27px;
+    padding: 0 8px;
+    font-size: 11.8px;
+  }
+
+  .sinner-chip .sinner-num {
+    display: none;
+  }
+
+  .status-bar {
+    margin-top: 7px;
+    gap: 4px;
+  }
+
+  .result-count {
+    font-size: 12px;
+  }
+
+  .summary-pill {
+    font-size: 10.5px;
+    padding: 1px 6px;
+  }
+
+  .hint-text {
+    display: none;
+  }
+
+  /* Compact 2-column card grid on phone */
+  .cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .card-body {
+    padding: 7px 8px 8px;
+    gap: 4px;
+  }
+
+  .card-title {
+    font-size: 12.5px;
+    min-height: 30px;
+  }
+
+  .kw-badge {
+    font-size: 10px;
+    padding: 1px 5px;
+  }
+
+  /* Mobile Modal */
+  .modal-backdrop {
+    padding: 10px;
+  }
+
+  .modal-panel {
+    padding: 14px;
+    max-height: 92vh;
+  }
+
+  .modal-hero {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .modal-portrait {
+    width: 120px;
+  }
+
+  .modal-title {
+    font-size: 17px;
+  }
+
+  .synergy-card-head {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  /* Floating one-tap return to top filters when scrolled down */
+  .mobile-back-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    position: fixed;
+    right: 14px;
+    bottom: 16px;
+    z-index: 45;
+    height: 36px;
+    padding: 0 13px;
+    border-radius: 999px;
+    border: 1px solid var(--gold);
+    background: rgba(20, 17, 14, 0.92);
+    backdrop-filter: blur(6px);
+    color: var(--gold-bright);
+    font-size: 12.5px;
+    font-weight: 700;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(10px);
+    transition: opacity 0.18s ease, transform 0.18s ease;
+  }
+
+  .mobile-back-top.visible {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
 }

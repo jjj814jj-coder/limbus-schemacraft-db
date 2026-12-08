@@ -2,3 +2,8 @@
 Thumbs.db
 desktop.ini
 *.log
+
+# Local-only unpack & deploy helper scripts (keep on PC, do not publish to GitHub)
+scripts/
+*.bat
+data/database.json
